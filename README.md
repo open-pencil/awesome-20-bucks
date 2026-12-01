@@ -65,7 +65,6 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Uizard](https://uizard.io) - $12 a month. Billed yearly only. “AI UI design is here\!”
 - [Mockplus](https://www.mockplus.com) - $3 a month. Promo: 60% off $8. “Design, prototype and deliver your digital future”
 - [MagicPath](https://www.magicpath.ai) - $10 a month. No AI credits; Pro with credits is $30. “The visual layer for all your agent work” [Meters the agent you already pay for.](https://www.magicpath.ai/pricing)
-- [QuiverAI](https://quiver.ai) - $8 a month. Includes $5 of usage a week; Plus is $20. “Frontier AI for Design”
 
 ## Price Not Published
 
