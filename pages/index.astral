@@ -11,6 +11,7 @@ assigns =
     strip: Tools.price_strip(@site),
     adjacent: Tools.with_status(@site, "adjacent"),
     dead: Tools.with_status(@site, "dead"),
+    cloud_note: SiteInfo.cloud_note(),
     repo: GitHub.stats(),
     repo_url: GitHub.url()
   )
@@ -35,7 +36,7 @@ assigns =
           <dl class="grid grid-cols-3 gap-x-6 sm:gap-x-12">
             <.stat value={@stats.about_twenty} label="charge about $20" />
             <.stat value={@stats.metering} label="meter your agent" class="text-coral" />
-            <.stat value="$0" label="OpenPencil" class="text-lime" />
+            <.stat value="$0" label="OpenPencil" class="text-lime" note={@cloud_note} />
           </dl>
         </div>
       </div>

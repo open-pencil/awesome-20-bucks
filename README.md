@@ -63,7 +63,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 
 *Yours to keep, whatever happens to the company.*
 
-- [OpenPencil](https://openpencil.dev) - Free. “Open-source design editor.” **Ours.**
+- [OpenPencil](https://openpencil.dev) - Free. The editor is free. Hosted Cloud is optional, and its server is open source, so you can run your own. “Open-source design editor.” **Ours.**
 - [Penpot](https://penpot.app) - $7 a month. Capped at $175 a month for the whole team. “Think and build digital products. Together.”
 - [Onlook](https://www.onlook.com/) - Free. Free app; teams get custom pricing. “The Developer Tool for Visual Engineers”
 - [Doop](https://doop.design) - $20 a month. “Design with AI agents.”

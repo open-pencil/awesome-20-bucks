@@ -6,6 +6,7 @@ motto_source: https://github.com/open-pencil/open-pencil
 checked: 2026-12-01
 logo: ./logos/openpencil.svg
 price: 0
+price_note: "The editor is free. Hosted Cloud is optional, and its server is open source, so you can run your own"
 price_source: "https://github.com/open-pencil/open-pencil"
 free_tier: Everything
 meters_agent: false

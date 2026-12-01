@@ -1,0 +1,17 @@
+---
+# An asterisk that opens a short note in a popover anchored beneath it.
+assigns = assign_new(assigns, :class, fn -> "text-muted hover:text-ink" end)
+---
+<button
+  type="button"
+  popovertarget={@id}
+  class={["ml-0.5 cursor-help align-super text-[0.45em] font-medium", @class]}
+  aria-label={@text}
+>*</button>
+<span
+  id={@id}
+  popover
+  class="m-0 inset-auto max-w-72 rounded-[10px] border border-rule bg-paper px-3 py-2.5 font-sans text-sm font-normal leading-normal tracking-normal text-ink shadow-lg [position-area:bottom] [position-try-fallbacks:flip-block] not-supports-[position-area:bottom]:inset-0 not-supports-[position-area:bottom]:m-auto not-supports-[position-area:bottom]:h-fit"
+>
+  {@text}
+</span>

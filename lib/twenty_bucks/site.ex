@@ -28,6 +28,13 @@ defmodule TwentyBucks.Site do
       "Or you could own your tools."
   end
 
+  @doc "Our own asterisk: the editor is free, and the hosted Cloud we sell is optional."
+  @spec cloud_note() :: String.t()
+  def cloud_note do
+    "The editor is free. We also sell optional hosted Cloud, and its server is open source, " <>
+      "so you can run your own. Yes, we see it."
+  end
+
   @doc "Where the $20 comes from: Figma's Professional Full seat, billed monthly."
   @spec figma_pricing() :: String.t()
   def figma_pricing, do: "https://www.figma.com/pricing/"

@@ -13,7 +13,7 @@
       </a>
       <a
         href="https://github.com/open-pencil/awesome-20-bucks"
-        class="opacity-80 hover:opacity-100"
+        class="hidden opacity-80 hover:opacity-100 sm:inline"
         aria-label="Source on GitHub"
       >
         <.icon name="simple-icons:github" class="size-5" aria-hidden="true" />
