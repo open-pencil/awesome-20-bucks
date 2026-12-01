@@ -101,7 +101,7 @@ defmodule TwentyBucks.SocialImages do
 
     figures = [
       {"#{stats.competitors}", "want Figma's $20", @colors.ink},
-      {"#{stats.about_twenty}", "charge about that", @colors.ink},
+      {"#{stats.about_twenty}", "charge about $20/mo", @colors.ink},
       {"#{stats.metering}", "meter your agent", @colors.coral},
       {"$0", "for OpenPencil", @colors.lime}
     ]
@@ -203,7 +203,7 @@ defmodule TwentyBucks.SocialImages do
     figures
     |> Enum.with_index()
     |> Enum.reduce(document, fn {{value, label, color}, index}, document ->
-      x = 744 + rem(index, 2) * 200
+      x = 720 + rem(index, 2) * 200
       y = 150 + div(index, 2) * 104
 
       document
@@ -262,7 +262,7 @@ defmodule TwentyBucks.SocialImages do
   defp club(document, 20, count, center, faces) do
     top = stack_top(count)
 
-    centered(document, "Figma's $20", center, top - 12, faces.bold, 16, @colors.lime)
+    centered(document, "Figma's $20/mo", center, top - 12, faces.bold, 16, @colors.lime)
   end
 
   defp club(document, _price, _count, _center, _faces), do: document

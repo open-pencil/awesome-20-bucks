@@ -27,7 +27,7 @@ assigns =
           />
         </a>
         <span :if={price == 20} class="whitespace-nowrap text-center text-xs font-semibold leading-tight text-lime">
-          Figma's $20
+          Figma's $20/mo
         </span>
       </div>
     </div>

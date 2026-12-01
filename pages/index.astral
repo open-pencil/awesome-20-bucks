@@ -28,13 +28,13 @@ assigns =
         <div class="mt-6 grid gap-6 sm:mt-8 sm:gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <div class="text-xl sm:text-2xl">
             <p>
-              <a href={SiteInfo.figma_pricing()} class="underline decoration-white/30 underline-offset-4 hover:decoration-white">Figma charges $20 a seat.</a>
+              <a href={SiteInfo.figma_pricing()} class="underline decoration-white/30 underline-offset-4 hover:decoration-white">Figma charges $20 a month per seat.</a>
               {@stats.competitors} startups want it.
             </p>
             <p class="mt-2 text-lime">Design agents deserve a free, open-source harness.</p>
           </div>
           <dl class="grid grid-cols-3 gap-x-6 sm:gap-x-12">
-            <.stat value={@stats.about_twenty} label="charge about $20" />
+            <.stat value={@stats.about_twenty} label="charge about $20/mo" />
             <.stat value={@stats.metering} label="meter your agent" class="text-coral" />
             <.stat value="$0" label="OpenPencil" class="text-lime" note={@cloud_note} />
           </dl>

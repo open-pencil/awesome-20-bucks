@@ -40,12 +40,14 @@ jobs:
       - name: README matches content/tools
         run: git diff --exit-code README.md || (echo "::error::README.md is out of date. Run mix astral.build and commit it." && exit 1)
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && vars.DEPLOY_PAGES == 'true'
         with:
           path: dist
 
+  # Pages needs a public repo (or a paid plan). Turn deploys on at launch with:
+  #   gh variable set DEPLOY_PAGES --body true
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && vars.DEPLOY_PAGES == 'true'
     needs: build
     runs-on: ubuntu-latest
     environment:
