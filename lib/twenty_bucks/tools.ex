@@ -77,6 +77,7 @@ defmodule TwentyBucks.Tools do
     {:club, "The $20 Club", "About $20 per editor per month, give or take a lunch."},
     {:premium, "Premium Disruptors", "More than $25, because agents are expensive."},
     {:discount, "Discount Disruptors", "Under $15, for now."},
+    {:unpriced, "Price Not Published", "Ask sales. We assume about $20."},
     {:free, "Free and Open Source", "Yours to keep, whatever happens to the company."}
   ]
 
@@ -242,7 +243,8 @@ defmodule TwentyBucks.Tools do
   end
 
   defp category(%{open_source: true}), do: :free
-  defp category(%{price: price}) when price in [0, nil], do: :free
+  defp category(%{price: nil}), do: :unpriced
+  defp category(%{price: 0}), do: :free
   defp category(%{price: price}) when price > 25, do: :premium
   defp category(%{price: price}) when price < 15, do: :discount
   defp category(_data), do: :club

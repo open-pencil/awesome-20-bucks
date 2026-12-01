@@ -20,6 +20,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [The $20 Club](#the-20-club)
 - [Premium Disruptors](#premium-disruptors)
 - [Discount Disruptors](#discount-disruptors)
+- [Price Not Published](#price-not-published)
 - [Free and Open Source](#free-and-open-source)
 - [Adjacent: Prompt to App](#adjacent-prompt-to-app)
 - [Graveyard](#graveyard)
@@ -29,25 +30,31 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 *About $20 per editor per month, give or take a lunch.*
 
 - [Paper](https://paper.design/) - $16 a month. Yearly billing only; $20 shown struck through. “design incredible — the connected canvas for teams shipping with agents” [Meters the agent you already pay for.](https://paper.design/pricing)
+- [FLORA](https://flora.ai) - $18 a month. Plus a pooled usage budget at model rates. “Your creative workspace”
 - [Relume](https://www.relume.ai) - $18 a month. “From $18”, per account. “Fastest AI website builder for simple marketing sites”
 - [Magic Patterns](https://www.magicpatterns.com/) - $20 a month. Per workspace, not per seat. “The design layer of your software factory.”
+- [Pixso](https://pixso.net) - $18 a month. Monthly billing is “to be discontinued”; $148 a seat yearly. “The collaborative UI/UX design tool, powered by AI” [Meters the agent you already pay for.](https://pixso.net/pixso-mcp/)
 - [pen.dev](https://www.pen.dev/) - $20 a month. “pen.dev is an agentic canvas for building bold ideas.” [Meters the agent you already pay for.](https://www.pen.dev/pricing)
 - [Subframe](https://www.subframe.com/) - $20 a month. “Design & build in one tool.”
 - [Banani](https://www.banani.co) - $20 a month. “Design stunning UIs with AI”
 - [Flowstep](https://flowstep.ai) - $15 a month. 80 AI messages a month. “The design canvas for agents.”
 - [Polymet](https://polymet.ai) - $25 a month. Per organization, not per seat. “AI product designer, at your service.”
+- [Brilliant](https://brilliant.design) - $20 a month. Personal plan; Team is from $25 a seat. “The intelligent canvas for the agent era.”
 - [Wonder](https://wonder.design) - $20 a month. “Where you and your agents design and code on the same canvas.”
 - [Kite](https://kite.new/) - $20 a month. “The design canvas for agents and humans.” [Meters the agent you already pay for.](https://kite.new/pricing)
 - [Moonchild](https://moonchild.ai) - $15 a month. “Stop designing from scratch”
+- [Tenor](https://tenor.design) - $25 a month. $22 billed yearly; no free plan. “A clear way forward”
 
 ## Premium Disruptors
 
 *More than $25, because agents are expensive.*
 
 - [UXPin](https://www.uxpin.com) - $49 a month. “Design, generate, and ship. With real coded components.”
+- [Moda](https://moda.app) - $30 a month. Credits: 6,000 a seat a month. “Finally, AI designs you can edit”
 - [UX Pilot](https://uxpilot.ai) - $29 a month. “Create UI that’s worth building on”
 - [Figr](https://figr.design) - $39 a month. “Design with an AI that already understands your product”
 - [Sleek](https://sleek.design) - $29 a month. “Make your app look designed.”
+- [Dessn](https://www.dessn.com) - $30 a month. “Your entire product, on a canvas.” [Meters the agent you already pay for.](https://www.dessn.com/pricing)
 
 ## Discount Disruptors
 
@@ -58,16 +65,26 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Uizard](https://uizard.io) - $12 a month. Billed yearly only. “AI UI design is here\!”
 - [Mockplus](https://www.mockplus.com) - $3 a month. Promo: 60% off $8. “Design, prototype and deliver your digital future”
 - [MagicPath](https://www.magicpath.ai) - $10 a month. No AI credits; Pro with credits is $30. “The visual layer for all your agent work” [Meters the agent you already pay for.](https://www.magicpath.ai/pricing)
+- [QuiverAI](https://quiver.ai) - $8 a month. Includes $5 of usage a week; Plus is $20. “Frontier AI for Design”
+
+## Price Not Published
+
+*Ask sales. We assume about $20.*
+
+- [Lunagraph](https://www.lunagraph.com) - “Design with code. Code with design.”
+- [Proto](https://prototypes.fun) - “The Designer's Coding Agent”
 
 ## Free and Open Source
 
 *Yours to keep, whatever happens to the company.*
 
 - [OpenPencil](https://openpencil.dev) - Free. The editor is free. Hosted Cloud is optional, and its server is open source, so you can run your own. “Open-source design editor.” **Ours.**
+- [OpenDesign](https://open-design.ai) - $10 a month. Optional Cloud credits; the app itself is free and open source. “The First Collaborative Design Agent Workspace”
 - [Penpot](https://penpot.app) - $7 a month. Capped at $175 a month for the whole team. “Think and build digital products. Together.”
 - [Onlook](https://www.onlook.com/) - Free. Free app; teams get custom pricing. “The Developer Tool for Visual Engineers”
 - [Doop](https://doop.design) - $20 a month. “Design with AI agents.”
 - [Google Stitch](https://stitch.withgoogle.com) - Free. Free Google Labs experiment. “Stitch - Design with AI”
+- [Handmade](https://usehandmade.com) - Free. Free during beta. “Design in code. No round trip.”
 
 ## Adjacent: Prompt to App
 
@@ -75,12 +92,17 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 
 - [Alloy](https://alloy.app) - $20 a month. Prototypes features on top of captured pages of your product.
 - [Anima](https://www.animaapp.com) - Turns Figma designs into code.
+- [Base44](https://base44.com) - $20 a month. Builds working apps and websites from a description.
+- [Biscuit](https://www.biscuit.so) - Free. Builds internal tools and dashboards from a description.
 - [Bolt](https://bolt.new) - $25 a month. Builds and deploys web apps from prompts in the browser.
 - [Builder.io](https://www.builder.io) - $24 a month. Visual editor with an agent that edits your codebase.
 - [Kombai](https://kombai.com) - $20 a month. Agent that turns designs into frontend code.
 - [Lovable](https://lovable.dev) - $25 a month. Builds full-stack web apps from a chat.
+- [Omma](https://omma.build) - $39 a month. Generates websites, apps and 3D scenes from prompts. By Spline.
 - [Replit](https://replit.com) - $20 a month. Cloud IDE with an agent that builds apps.
+- [Shipper](https://shipper.now) - $39 a month. Builds and hosts apps from chat messages.
 - [Superdesign](https://superdesign.dev) - Design agent that runs inside your IDE.
+- [tldraw](https://tldraw.dev) - Infinite-canvas SDK for React; production use needs a commercial license.
 - [v0](https://v0.app) - $30 a month. Generates React apps from prompts.
 
 ## Graveyard

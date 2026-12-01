@@ -10,13 +10,13 @@ assigns =
 <figure class="gutter pb-12" aria-labelledby="strip-caption">
   <div class="sheet" style={"--columns:#{@count}"}>
     <div class="grid grid-cols-[repeat(var(--columns),minmax(0,1fr))] items-end border-b border-lime/45">
-      <div :for={{price, tools} <- @columns} class="flex flex-col-reverse items-center gap-[5px] pb-2">
+      <div :for={{price, tools} <- @columns} class="flex flex-col-reverse items-center gap-1 pb-2">
         <a
           :for={tool <- tools}
           href={tool.route_path}
           data-ours={tool.data.ours}
           title={"#{tool.data.name}: #{Tools.price_label(tool.data.price)}"}
-          class="grid aspect-square w-[clamp(20px,2.6vw,31px)] place-items-center rounded-[25%] bg-white shadow-[0_1px_0_rgb(0_0_0/0.25)] transition-[translate] duration-150 hover:-translate-y-0.5 motion-reduce:transition-none data-ours:outline-3 data-ours:outline-offset-2 data-ours:outline-lime"
+          class="grid aspect-square w-[clamp(20px,2.4vw,28px)] place-items-center rounded-[25%] bg-white shadow-[0_1px_0_rgb(0_0_0/0.25)] transition-[translate] duration-150 hover:-translate-y-0.5 motion-reduce:transition-none data-ours:outline-3 data-ours:outline-offset-2 data-ours:outline-lime"
         >
           <.image
             src={tool.data.logo}
