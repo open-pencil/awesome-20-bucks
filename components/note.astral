@@ -1,7 +1,8 @@
 ---
 # An asterisk that opens a short note in a popover anchored beneath it: on hover or focus
 # through interest invokers (`interestfor`), and on click or tap through `popovertarget`.
-# assets/app.ts adds hover where browsers lack interest invokers.
+# assets/app.ts adds hover where browsers lack interest invokers. The asterisk hangs past
+# the end of its number (the parent must be `relative`), so numbers align with or without one.
 assigns = assign_new(assigns, :class, fn -> "text-muted hover:text-ink" end)
 ---
 <button
@@ -9,7 +10,10 @@ assigns = assign_new(assigns, :class, fn -> "text-muted hover:text-ink" end)
   popovertarget={@id}
   popovertargetaction="show"
   interestfor={@id}
-  class={["ml-0.5 cursor-help align-super text-[0.45em] font-medium", @class]}
+  class={[
+    "absolute left-full top-0 cursor-help px-1 font-sans text-[max(0.45em,18px)] font-bold leading-none",
+    @class
+  ]}
   aria-label={@text}
 >*</button>
 <span
