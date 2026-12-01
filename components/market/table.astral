@@ -8,7 +8,7 @@ assigns = assign(assigns, :features, Tools.features())
 <div class="@container/market">
   <table data-market class="w-full border-collapse">
     <thead class="cards:hidden">
-      <tr class="*:sticky *:top-0 *:z-10 *:border-b *:border-ink *:bg-paper *:px-2 *:py-3 *:align-bottom *:text-[13px] *:font-medium *:whitespace-nowrap *:text-muted">
+      <tr class="*:sticky *:top-0 *:z-10 *:border-b *:border-ink/25 *:bg-paper *:px-2 *:py-3 *:align-bottom *:text-[13px] *:font-medium *:whitespace-nowrap *:text-muted">
         <th scope="col" data-sort="name" data-order="ascending" class="group text-left">
           <.sort_button label="Tool" />
         </th>

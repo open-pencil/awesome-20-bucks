@@ -57,7 +57,7 @@ assigns =
 
   <main class="gutter py-14">
     <div class="sheet grid gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
-      <dl class="border-t border-ink">
+      <dl class="border-t border-ink/25">
         <.fact :if={@data.price_note} label="The catch">{@data.price_note}.</.fact>
         <.fact :if={@data.free_tier} label="Free plan">{@data.free_tier}</.fact>
         <.fact :if={@data.ai} label="AI">{Tools.ai_label(@data.ai)}</.fact>

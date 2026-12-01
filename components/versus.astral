@@ -13,7 +13,7 @@ assigns =
 <table class="w-full self-center text-left max-sm:text-[15px]">
   <caption class="sr-only">Another SaaS seat compared with open source</caption>
   <thead>
-    <tr class="text-sm font-semibold *:border-b *:border-ink *:py-3.5 *:pr-4 max-sm:grid max-sm:grid-cols-2">
+    <tr class="text-sm font-semibold *:border-b *:border-ink/25 *:py-3.5 *:pr-4 max-sm:grid max-sm:grid-cols-2">
       <td class="max-sm:hidden"></td>
       <th scope="col" class="text-bad">Another SaaS seat</th>
       <th scope="col" class="text-good">Open source</th>
