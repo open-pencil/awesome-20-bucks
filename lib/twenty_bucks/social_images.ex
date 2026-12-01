@@ -344,6 +344,9 @@ defmodule TwentyBucks.SocialImages do
 
   defp standing(%Entry{data: %{ours: true}}, _site), do: "The free one. Invest $20 instead."
 
+  defp standing(%Entry{data: %{open_source: true, price: 0}}, _site),
+    do: "Free and open source. Doesn't want your $20."
+
   defp standing(%Entry{data: %{status: "dead"}}, site),
     do: "One of #{length(Tools.with_status(site, "dead"))} in the Graveyard of the $20 market."
 

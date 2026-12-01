@@ -89,6 +89,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Penpot](https://penpot.app) - $7 a month. Capped at $175 a month for the whole team. “Think and build digital products. Together.”
 - [Onlook](https://www.onlook.com/) - Free. Free app; teams get custom pricing. “The Developer Tool for Visual Engineers”
 - [Doop](https://doop.design) - $20 a month. “Design with AI agents.”
+- [FigCraft](https://getartcraft.com/apps/figcraft) - Free. “Interface design and prototyping: open source, collaborative and built in pure Rust.”
 - [Google Stitch](https://stitch.withgoogle.com) - Free. Free Google Labs experiment. “Stitch - Design with AI”
 - [Handmade](https://usehandmade.com) - Free. During beta. “Design in code. No round trip.”
 - [Hexby](https://hexby.ai) - Free. During beta. “Design directly in your codebase. Collaborate with your agents & team.”

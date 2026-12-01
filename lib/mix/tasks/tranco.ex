@@ -17,8 +17,8 @@ defmodule Mix.Tasks.Tranco do
   @api "https://tranco-list.eu/api/ranks/domain/"
   @pause :timer.seconds(1) + 100
   # Domains that rank a whole company rather than the tool: Google Stitch lives on
-  # withgoogle.com, and claude.com is all of Claude, not just Claude Design.
-  @shared ~w(withgoogle.com claude.com)
+  # withgoogle.com, claude.com is all of Claude, and getartcraft.com hosts every ArtCraft app.
+  @shared ~w(withgoogle.com claude.com getartcraft.com)
 
   @impl Mix.Task
   def run(_args) do
