@@ -18,6 +18,15 @@
       >
         <.icon name="simple-icons:github" class="size-5" aria-hidden="true" />
       </a>
+      <button
+        type="button"
+        data-theme-toggle
+        aria-label="Switch theme"
+        class="hidden cursor-pointer opacity-80 hover:opacity-100 in-[.js]:inline-flex"
+      >
+        <.icon name="lucide:moon" class="size-5 dark:hidden" aria-hidden="true" />
+        <.icon name="lucide:sun" class="hidden size-5 dark:inline-block" aria-hidden="true" />
+      </button>
       <a
         href="https://ko-fi.com/dannote"
         class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-lime px-3.5 py-1.5 font-semibold text-note no-underline hover:bg-white"

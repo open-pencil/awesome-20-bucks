@@ -1,3 +1,5 @@
+import "./theme";
+
 // Copy buttons: data-copy names the element whose text goes to the clipboard, and the
 // button carries data-copied for two seconds so its label can say so.
 for (const button of document.querySelectorAll<HTMLButtonElement>("[data-copy]")) {

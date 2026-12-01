@@ -37,6 +37,19 @@
   --color-bad: light-dark(#cf3d27, #ff7f6a);
 }
 
+/* The dark theme: chosen with the toggle, or the system's when nothing is chosen. */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:where(:not([data-theme="light"], [data-theme="light"] *)) {
+      @slot;
+    }
+  }
+}
+
 /* The market map's two layouts, by the width of its own container. */
 @custom-variant cards (@container market (width < 55rem));
 @custom-variant wide (@container market (width >= 55rem));
@@ -48,6 +61,15 @@
 @layer base {
   :root {
     color-scheme: light dark;
+
+    &[data-theme="light"] {
+      color-scheme: light;
+    }
+
+    &[data-theme="dark"] {
+      color-scheme: dark;
+    }
+
     font-feature-settings: "cv11", "ss03";
   }
 
