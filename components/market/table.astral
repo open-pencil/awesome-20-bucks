@@ -54,14 +54,14 @@ assigns = assign(assigns, :features, Tools.features())
             {tool.data.name}
           </a>
         </td>
-        <td class="max-w-64 text-[15px] text-muted cards:col-span-full">
+        <td class="max-w-64 text-[15px] text-muted cards:col-span-full cards:text-ink">
           <a href={tool.data.motto_source} class="no-underline hover:underline">“{tool.data.motto}”</a>
         </td>
         <td class="text-right text-sm tabular-nums text-muted cards:col-span-full cards:text-left">
           <span :if={tool.data.tranco} class="wide:hidden">Traffic rank </span>{Tools.rank_label(tool.data.tranco)}
           <span :if={!tool.data.tranco && !tool.data.ours} class="text-muted/60">Not ranked</span>
         </td>
-        <td class="text-center cards:col-start-2 cards:row-start-1">
+        <td class="text-center cards:col-start-2 cards:row-start-1 cards:pr-3">
           <.price entry={tool} />
         </td>
         <td :for={feature <- @features} title={feature.hint} class="text-center cards:hidden">

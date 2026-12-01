@@ -9,18 +9,22 @@ assigns =
     {"If they disappear", "So does your work", "The code stays"}
   ])
 ---
-<table class="w-full self-center text-left">
+<%!-- On phones each row becomes two lines: the label across, then the two answers side by side. --%>
+<table class="w-full self-center text-left max-sm:text-[15px]">
   <caption class="sr-only">Another SaaS seat compared with open source</caption>
   <thead>
-    <tr class="text-sm font-semibold *:border-b *:border-ink *:py-3.5 *:pr-4">
-      <td></td>
+    <tr class="text-sm font-semibold *:border-b *:border-ink *:py-3.5 *:pr-4 max-sm:grid max-sm:grid-cols-2">
+      <td class="max-sm:hidden"></td>
       <th scope="col" class="text-bad">Another SaaS seat</th>
       <th scope="col" class="text-good">Open source</th>
     </tr>
   </thead>
   <tbody>
-    <tr :for={{label, seat, open} <- @rows} class="*:border-b *:border-rule *:py-3.5 *:pr-4 *:align-top">
-      <th scope="row" class="whitespace-nowrap font-medium text-muted">{label}</th>
+    <tr
+      :for={{label, seat, open} <- @rows}
+      class="*:border-b *:border-rule *:py-3.5 *:pr-4 *:align-top max-sm:grid max-sm:grid-cols-2 max-sm:border-b max-sm:border-rule max-sm:py-3 max-sm:*:border-0 max-sm:*:py-0"
+    >
+      <th scope="row" class="whitespace-nowrap font-medium text-muted max-sm:col-span-2 max-sm:pb-1 max-sm:text-xs">{label}</th>
       <td>{seat}</td>
       <td>{open}</td>
     </tr>
