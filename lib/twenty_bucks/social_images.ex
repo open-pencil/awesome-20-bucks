@@ -47,7 +47,8 @@ defmodule TwentyBucks.SocialImages do
     {"/apple-touch-icon.png", %{size: 180, label: "$20", rounded: false}}
   ]
 
-  @strip %{bottom: 562, tile: 26, gap: 5, label: 18}
+  # A column taller than `rows` tiles wraps into side-by-side stacks, as on the page.
+  @strip %{bottom: 562, tile: 26, gap: 5, label: 18, rows: 6}
   @marks %{top: 438, row: 50, size: 24, mark: 20, gap: 34}
   @footer %{rule: 524, baseline: 572, size: 24}
 
@@ -236,8 +237,8 @@ defmodule TwentyBucks.SocialImages do
       center = @inset + column_width * (index + 0.5)
 
       document
-      |> stack(tools, logos, center - @strip.tile / 2)
-      |> club(price, length(tools), center, faces)
+      |> stack(tools, logos, center)
+      |> club(price, rows_used(tools), center, faces)
       |> centered(
         "$#{price}",
         center,
@@ -249,15 +250,30 @@ defmodule TwentyBucks.SocialImages do
     end)
   end
 
-  defp stack(document, tools, logos, x) do
+  # Tiles fill each row left to right from the bottom up; a short top row is centred.
+  defp stack(document, tools, logos, center) do
+    stacks = stacks(tools)
+    pitch = @strip.tile + @strip.gap
+
     tools
+    |> Enum.chunk_every(stacks)
     |> Enum.with_index()
-    |> Enum.reduce(document, fn {tool, row}, document ->
+    |> Enum.reduce(document, fn {row_tools, row}, document ->
+      left = center - (length(row_tools) * pitch - @strip.gap) / 2
       y = stack_top(row + 1)
-      document = tile(document, logos[tool.slug], x, y, @strip.tile)
-      if tool.data.ours, do: ring(document, x, y, @strip.tile), else: document
+
+      row_tools
+      |> Enum.with_index()
+      |> Enum.reduce(document, fn {tool, column}, document ->
+        x = left + column * pitch
+        document = tile(document, logos[tool.slug], x, y, @strip.tile)
+        if tool.data.ours, do: ring(document, x, y, @strip.tile), else: document
+      end)
     end)
   end
+
+  defp stacks(tools), do: max(1, div(length(tools) + @strip.rows - 1, @strip.rows))
+  defp rows_used(tools), do: div(length(tools) + stacks(tools) - 1, stacks(tools))
 
   defp club(document, 20, count, center, faces) do
     top = stack_top(count)

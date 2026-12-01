@@ -1,38 +1,44 @@
 ---
-# Every priced tool's logo stacked in its $5 column, ours outlined at $0. Tiles shrink as
-# the tallest column grows, so the strip keeps its height and its axis on the first screen.
+# Every priced tool's logo stacked in its $5 column, ours outlined at $0. A column taller
+# than eight logos wraps into side-by-side stacks that fill from the bottom row up, so the
+# strip keeps its height, and its axis stays on the first screen, however many tools join.
 alias TwentyBucks.Tools
 
-tallest = assigns.columns |> Enum.map(&length(elem(&1, 1))) |> Enum.max(fn -> 1 end)
+rows = 8
 
 assigns =
   assign(assigns,
     count: length(assigns.columns),
-    tile: min(28, div(380, tallest) - 4)
+    stacks: Map.new(assigns.columns, fn {price, tools} -> {price, max(1, div(length(tools) + rows - 1, rows))} end)
   )
 ---
 <figure class="gutter pb-12" aria-labelledby="strip-caption">
-  <div class="sheet" style={"--columns:#{@count};--tile:#{@tile}px"}>
+  <div class="sheet" style={"--columns:#{@count};--tile:clamp(14px,2.4vw,28px)"}>
     <div class="grid grid-cols-[repeat(var(--columns),minmax(0,1fr))] items-end border-b border-lime/45">
-      <div :for={{price, tools} <- @columns} class="flex flex-col-reverse items-center gap-1 pb-2">
-        <a
-          :for={tool <- tools}
-          href={tool.route_path}
-          data-ours={tool.data.ours}
-          title={"#{tool.data.name}: #{Tools.price_label(tool.data.price)}"}
-          class="grid aspect-square w-[clamp(16px,2.4vw,var(--tile))] place-items-center rounded-[25%] bg-white shadow-[0_1px_0_rgb(0_0_0/0.25)] transition-[translate] duration-150 hover:-translate-y-0.5 motion-reduce:transition-none data-ours:outline-3 data-ours:outline-offset-2 data-ours:outline-lime"
-        >
-          <.image
-            src={tool.data.logo}
-            alt={tool.data.name}
-            width={72}
-            height={72}
-            class="size-[72%] object-contain"
-          />
-        </a>
-        <span :if={price == 20} class="whitespace-nowrap text-center text-xs font-semibold leading-tight text-lime">
+      <div :for={{price, tools} <- @columns} class="flex flex-col items-center gap-1.5 pb-2">
+        <span :if={price == 20} class="whitespace-nowrap text-xs font-semibold leading-tight text-lime">
           Figma's $20/mo
         </span>
+        <div
+          class="flex flex-wrap-reverse justify-center gap-1"
+          style={"width:calc(var(--tile) * #{@stacks[price]} + #{(@stacks[price] - 1) * 4}px)"}
+        >
+          <a
+            :for={tool <- tools}
+            href={tool.route_path}
+            data-ours={tool.data.ours}
+            title={"#{tool.data.name}: #{Tools.price_label(tool.data.price)}"}
+            class="grid aspect-square w-(--tile) place-items-center overflow-hidden rounded-[25%] bg-white shadow-[0_1px_0_rgb(0_0_0/0.25)] transition-[translate] duration-150 hover:-translate-y-0.5 motion-reduce:transition-none data-ours:outline-3 data-ours:outline-offset-2 data-ours:outline-lime"
+          >
+            <.image
+              src={tool.data.logo}
+              alt={tool.data.name}
+              width={72}
+              height={72}
+              class="size-[72%] object-contain"
+            />
+          </a>
+        </div>
       </div>
     </div>
     <div class="grid grid-cols-[repeat(var(--columns),minmax(0,1fr))] pt-2 text-center text-xs tabular-nums text-white/70">
