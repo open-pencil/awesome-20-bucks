@@ -20,7 +20,7 @@ assigns =
           Figma's $20/mo
         </span>
         <div
-          class="flex flex-wrap-reverse justify-center gap-1"
+          class="flex flex-wrap-reverse justify-end gap-1"
           style={"width:calc(var(--tile) * #{@stacks[price]} + #{(@stacks[price] - 1) * 4}px)"}
         >
           <a

@@ -250,25 +250,30 @@ defmodule TwentyBucks.SocialImages do
     end)
   end
 
-  # Tiles fill each row left to right from the bottom up; a short top row is centred.
+  # Tiles fill each row left to right from the bottom up; a short top row sits on the right,
+  # as on the page.
   defp stack(document, tools, logos, center) do
     stacks = stacks(tools)
-    pitch = @strip.tile + @strip.gap
+    right = center + (stacks * (@strip.tile + @strip.gap) - @strip.gap) / 2
 
     tools
     |> Enum.chunk_every(stacks)
-    |> Enum.with_index()
+    |> Enum.with_index(1)
     |> Enum.reduce(document, fn {row_tools, row}, document ->
-      left = center - (length(row_tools) * pitch - @strip.gap) / 2
-      y = stack_top(row + 1)
+      stack_row(document, row_tools, logos, right, stack_top(row))
+    end)
+  end
 
-      row_tools
-      |> Enum.with_index()
-      |> Enum.reduce(document, fn {tool, column}, document ->
-        x = left + column * pitch
-        document = tile(document, logos[tool.slug], x, y, @strip.tile)
-        if tool.data.ours, do: ring(document, x, y, @strip.tile), else: document
-      end)
+  defp stack_row(document, tools, logos, right, y) do
+    pitch = @strip.tile + @strip.gap
+    left = right - (length(tools) * pitch - @strip.gap)
+
+    tools
+    |> Enum.with_index()
+    |> Enum.reduce(document, fn {tool, column}, document ->
+      x = left + column * pitch
+      document = tile(document, logos[tool.slug], x, y, @strip.tile)
+      if tool.data.ours, do: ring(document, x, y, @strip.tile), else: document
     end)
   end
 
