@@ -38,7 +38,14 @@ defmodule TwentyBucks.SocialImages do
     bold: "Inter-Bold.ttf"
   }
 
-  @icons [{"/favicon.png", 64}, {"/apple-touch-icon.png", 180}]
+  # Tab icons are a lone "$" on a rounded tile, legible at 16px; the Apple touch icon has
+  # room for "$20" and stays square, because iOS masks it to its own shape.
+  @icons [
+    {"/favicon-16.png", %{size: 16, label: "$", rounded: true}},
+    {"/favicon-32.png", %{size: 32, label: "$", rounded: true}},
+    {"/favicon.png", %{size: 64, label: "$", rounded: true}},
+    {"/apple-touch-icon.png", %{size: 180, label: "$20", rounded: false}}
+  ]
 
   @strip %{bottom: 562, tile: 26, gap: 5, label: 18}
   @marks %{top: 438, row: 50, size: 24, mark: 20, gap: 34}
@@ -64,7 +71,7 @@ defmodule TwentyBucks.SocialImages do
         png_route(site, path(entry.route_path), :tool_card, %{slug: entry.slug})
       end
 
-    icons = for {icon_path, size} <- @icons, do: png_route(site, icon_path, :icon, %{size: size})
+    icons = for {icon_path, icon} <- @icons, do: png_route(site, icon_path, :icon, icon)
 
     [png_route(site, path(), :site_card, %{}) | cards] ++ icons
   end
@@ -75,8 +82,7 @@ defmodule TwentyBucks.SocialImages do
           {:ok, binary(), String.t()} | {:error, term()} | nil
   def render_route(%Route{kind: :site_card}, site, _opts), do: as_png(site_card(site))
 
-  def render_route(%Route{kind: :icon, assigns: %{size: size}}, _site, _opts),
-    do: as_png(icon(size))
+  def render_route(%Route{kind: :icon, assigns: icon}, _site, _opts), do: as_png(icon(icon))
 
   def render_route(%Route{kind: :tool_card, assigns: %{slug: slug}}, site, _opts) do
     entry = site |> Collection.entries(:tools) |> Enum.find(&(&1.slug == slug))
@@ -150,18 +156,21 @@ defmodule TwentyBucks.SocialImages do
     end
   end
 
-  @doc "The square icon: “$20” in lime on banknote green."
-  @spec icon(pos_integer()) :: {:ok, binary()} | {:error, term()}
-  def icon(size) do
+  @doc "An icon: the label in lime on banknote green, on a rounded tile or a full square."
+  @spec icon(%{size: pos_integer(), label: String.t(), rounded: boolean()}) ::
+          {:ok, binary()} | {:error, term()}
+  def icon(%{size: size, label: label, rounded: rounded}) do
     with {:ok, faces} <- typefaces() do
-      label = "$20"
-      font_size = size * 0.44
+      # A lone glyph fills most of the tile; "$20" needs room for three.
+      font_size = if String.length(label) == 1, do: size * 0.78, else: size * 0.44
+      tile = if rounded, do: [radius: size * 0.22], else: []
 
       canvas(size, size)
-      |> clear(@colors.ground)
+      |> clear("#00000000")
+      |> rect([x: 0, y: 0, width: size, height: size, fill: @colors.ground] ++ tile)
       |> text(label,
         x: (size - width(label, faces.display, font_size)) / 2,
-        y: size * 0.66,
+        y: size * 0.5 + font_size * 0.36,
         font: Font.new(faces.display),
         size: font_size,
         fill: @colors.lime
