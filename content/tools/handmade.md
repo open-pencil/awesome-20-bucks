@@ -4,7 +4,7 @@ url: "https://usehandmade.com"
 motto: "Design in code. No round trip."
 motto_source: "https://usehandmade.com"
 checked: 2026-12-01
-price_note: "Free during beta"
+price_note: "During beta"
 price_source: "https://usehandmade.com"
 logo: "./logos/handmade.svg"
 price: 0

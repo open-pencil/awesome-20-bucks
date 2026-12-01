@@ -43,6 +43,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Wonder](https://wonder.design) - $20 a month. “Where you and your agents design and code on the same canvas.”
 - [Kite](https://kite.new/) - $20 a month. “The design canvas for agents and humans.” [Meters the agent you already pay for.](https://kite.new/pricing)
 - [Claude Design](https://claude.com/design) - $20 a month. Claude Pro; Claude Design is included with every plan, Free too. “Design your idea with Claude”
+- [Modeinspect](https://modeinspect.com) - $20 a month. Flat per person, with monthly agent limits. “Design what ships. Not a picture of it.”
 - [Moonchild](https://moonchild.ai) - $15 a month. “Stop designing from scratch”
 - [Tenor](https://tenor.design) - $25 a month. $22 billed yearly; no free plan. “A clear way forward”
 
@@ -53,6 +54,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [UXPin](https://www.uxpin.com) - $49 a month. “Design, generate, and ship. With real coded components.”
 - [Moda](https://moda.app) - $30 a month. Credits: 6,000 a seat a month. “Finally, AI designs you can edit”
 - [UX Pilot](https://uxpilot.ai) - $29 a month. “Create UI that’s worth building on”
+- [Tempo](https://www.tempo.new) - $50 a month. One user; each extra is $40, and tests are metered. “design with code”
 - [Figr](https://figr.design) - $39 a month. “Design with an AI that already understands your product”
 - [Sleek](https://sleek.design) - $29 a month. “Make your app look designed.”
 - [Dessn](https://www.dessn.com) - $30 a month. “Your entire product, on a canvas.” [Meters the agent you already pay for.](https://www.dessn.com/pricing)
@@ -72,7 +74,9 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 *Ask sales. We assume about $20.*
 
 - [Lunagraph](https://www.lunagraph.com) - “Design with code. Code with design.”
+- [Noon](https://noon.design) - “Let design build”
 - [Proto](https://prototypes.fun) - “The Designer's Coding Agent”
+- [Rivet](https://rivet.design) - “Explore dozens of design directions from your agent.”
 
 ## Free and Open Source
 
@@ -84,12 +88,14 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Onlook](https://www.onlook.com/) - Free. Free app; teams get custom pricing. “The Developer Tool for Visual Engineers”
 - [Doop](https://doop.design) - $20 a month. “Design with AI agents.”
 - [Google Stitch](https://stitch.withgoogle.com) - Free. Free Google Labs experiment. “Stitch - Design with AI”
-- [Handmade](https://usehandmade.com) - Free. Free during beta. “Design in code. No round trip.”
+- [Handmade](https://usehandmade.com) - Free. During beta. “Design in code. No round trip.”
+- [Hexby](https://hexby.ai) - Free. During beta. “Design directly in your codebase. Collaborate with your agents & team.”
 
 ## Adjacent: Prompt to App
 
 *Not design tools, but they want the same $20.*
 
+- [AIDesigner](https://www.aidesigner.ai) - $10 a month. Generates UI, landing pages and brand kits from prompts.
 - [Alloy](https://alloy.app) - $20 a month. Prototypes features on top of captured pages of your product.
 - [Anima](https://www.animaapp.com) - Turns Figma designs into code.
 - [Base44](https://base44.com) - $20 a month. Builds working apps and websites from a description.
@@ -97,6 +103,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Bolt](https://bolt.new) - $25 a month. Builds and deploys web apps from prompts in the browser.
 - [Builder.io](https://www.builder.io) - $24 a month. Visual editor with an agent that edits your codebase.
 - [Kombai](https://kombai.com) - $20 a month. Agent that turns designs into frontend code.
+- [Letter](https://letter.dev/commandl) - Turns edits made on your live site into pull requests.
 - [Lovable](https://lovable.dev) - $25 a month. Builds full-stack web apps from a chat.
 - [Omma](https://omma.build) - $39 a month. Generates websites, apps and 3D scenes from prompts. By Spline.
 - [Replit](https://replit.com) - $20 a month. Cloud IDE with an agent that builds apps.
