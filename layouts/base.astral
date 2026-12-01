@@ -10,7 +10,13 @@ assigns =
 <!doctype html>
 <html lang="en">
   <head>
-    <.head title={@title} description={@description} route={@route} entry={assigns[:entry]} />
+    <.head
+      title={@title}
+      share_title={assigns[:share_title] || @title}
+      description={@description}
+      route={@route}
+      entry={assigns[:entry]}
+    />
     <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href={Astral.asset_path(@site, "app.css")} />

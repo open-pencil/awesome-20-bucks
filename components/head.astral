@@ -8,8 +8,10 @@ tool = assigns[:entry] && assigns[:entry].collection == :tools
 image_url = SiteInfo.absolute_url(SocialImages.path(if tool, do: route))
 image_alt = if tool, do: assigns[:title], else: "#{SiteInfo.title()} — #{SiteInfo.domain()}"
 
+# Link previews show the site name on its own line, so shared titles drop the brand suffix.
 assigns =
   assigns
+  |> assign_new(:share_title, fn -> assigns[:title] end)
   |> assign(:canonical, canonical)
   |> assign(:image_url, image_url)
   |> assign(:image_alt, image_alt)
@@ -33,16 +35,16 @@ assigns =
 <meta name="description" content={@description} />
 <meta property="og:type" content="website" />
 <meta property="og:url" content={@canonical} />
-<meta property="og:title" content={@title} />
+<meta property="og:title" content={@share_title} />
 <meta property="og:description" content={@description} />
-<meta property="og:site_name" content={SiteInfo.domain()} />
+<meta property="og:site_name" content={SiteInfo.name()} />
 <meta property="og:image" content={@image_url} />
 <meta property="og:image:type" content="image/png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content={@image_alt} />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content={@title} />
+<meta name="twitter:title" content={@share_title} />
 <meta name="twitter:description" content={@description} />
 <meta name="twitter:image" content={@image_url} />
 <meta name="twitter:image:alt" content={@image_alt} />

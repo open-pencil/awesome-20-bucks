@@ -5,6 +5,7 @@ alias TwentyBucks.Site, as: SiteInfo
 assigns =
   assign(assigns,
     title: "#{SiteInfo.name()}: #{SiteInfo.title()}",
+    share_title: SiteInfo.title(),
     lead: Tools.ours(@site),
     rows: Tools.market(@site),
     stats: Tools.stats(@site),

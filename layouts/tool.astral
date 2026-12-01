@@ -11,7 +11,12 @@ assigns =
       "https://github.com/open-pencil/awesome-20-bucks/edit/main/content/tools/#{@entry.slug}.md"
   )
 ---
-<Layouts.base {assigns} title={"#{@data.name} · Awesome $20 Bucks"} description={Tools.summary(@data)}>
+<Layouts.base
+  {assigns}
+  title={"#{@data.name} · Awesome $20 Bucks"}
+  share_title={Enum.join(Enum.reject([@data.name, Tools.price_label(@data.price)], &is_nil/1), ": ")}
+  description={Tools.summary(@data)}
+>
   <div class="bg-note text-white">
     <Site.header />
 

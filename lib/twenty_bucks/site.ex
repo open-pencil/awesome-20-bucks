@@ -24,8 +24,8 @@ defmodule TwentyBucks.Site do
   @doc "The default description for the site and its social card."
   @spec description(non_neg_integer()) :: String.t()
   def description(count) do
-    "Figma charges $20 a month per editor. #{count} startups are fighting for that $20. " <>
-      "Or you could own your tools."
+    "Prices, mottos and traffic ranks of #{count} design tools after Figma's $20/mo seat, " <>
+      "and who meters your agent."
   end
 
   @doc "Our own asterisk: the editor is free, and the hosted Cloud we sell is optional."
