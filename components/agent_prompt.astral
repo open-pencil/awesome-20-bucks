@@ -1,5 +1,6 @@
 ---
-# The business plan as a Markdown prompt, highlighted by Lumis, with a copy button.
+# The business plan as a Markdown prompt, highlighted by Lumis, with a copy button: in the
+# header from tablet width up, as a full-width footer on phones.
 # Lumis emits `.l-*` token classes; the arbitrary variants below give them the site's palette.
 assigns = assign(assigns, :html, Phoenix.HTML.raw(TwentyBucks.Prompt.html()))
 ---
@@ -8,16 +9,11 @@ assigns = assign(assigns, :html, Phoenix.HTML.raw(TwentyBucks.Prompt.html()))
     <span class="inline-flex items-center gap-2 text-sm text-white/60">
       <.icon name="lucide:file-text" class="size-4" aria-hidden="true" />prompt.md
     </span>
-    <button
-      type="button"
-      data-copy="agent-prompt"
-      class="group inline-flex cursor-pointer items-center gap-2 rounded-full bg-lime px-4 py-2 text-sm font-semibold text-note hover:bg-white"
-    >
-      <.icon name="lucide:copy" class="size-4 group-data-copied:hidden" aria-hidden="true" />
-      <.icon name="lucide:check" class="hidden size-4 group-data-copied:inline" aria-hidden="true" />
-      <span class="group-data-copied:hidden">Copy prompt to your agent</span>
-      <span class="hidden group-data-copied:inline">Copied. Good luck.</span>
-    </button>
+    <.copy_button
+      target="agent-prompt"
+      label="Copy prompt to your agent"
+      class="max-sm:hidden rounded-full px-4 py-2"
+    />
   </div>
   <div
     id="agent-prompt"
@@ -25,4 +21,9 @@ assigns = assign(assigns, :html, Phoenix.HTML.raw(TwentyBucks.Prompt.html()))
   >
     {@html}
   </div>
+  <.copy_button
+    target="agent-prompt"
+    label="Copy prompt to your agent"
+    class="w-full border-t border-white/10 py-3.5 sm:hidden"
+  />
 </div>

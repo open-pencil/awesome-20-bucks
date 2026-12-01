@@ -1,0 +1,18 @@
+---
+# Copies the text of the element named by `target`; assets/app.ts marks it data-copied
+# for two seconds so the label can say so.
+assigns = assign_new(assigns, :class, fn -> nil end)
+---
+<button
+  type="button"
+  data-copy={@target}
+  class={[
+    "group inline-flex cursor-pointer items-center justify-center gap-2 bg-lime text-sm font-semibold text-note hover:bg-white",
+    @class
+  ]}
+>
+  <.icon name="lucide:copy" class="size-4 group-data-copied:hidden" aria-hidden="true" />
+  <.icon name="lucide:check" class="hidden size-4 group-data-copied:inline" aria-hidden="true" />
+  <span class="group-data-copied:hidden">{@label}</span>
+  <span class="hidden group-data-copied:inline">Copied. Good luck.</span>
+</button>
