@@ -61,7 +61,7 @@ assigns = assign(assigns, :features, Tools.features())
           <span :if={tool.data.tranco} class="wide:hidden">Traffic rank </span>{Tools.rank_label(tool.data.tranco)}
           <span :if={!tool.data.tranco && !tool.data.ours} class="text-muted/60">Not ranked</span>
         </td>
-        <td class="text-center cards:col-start-2 cards:row-start-1 cards:pr-3">
+        <td class="text-center cards:col-start-2 cards:row-start-1">
           <.price entry={tool} />
         </td>
         <td :for={feature <- @features} title={feature.hint} class="text-center cards:hidden">

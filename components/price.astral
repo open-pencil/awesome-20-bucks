@@ -2,7 +2,7 @@
 # The price, with its catch behind an asterisk.
 assigns = assign(assigns, :data, assigns.entry.data)
 ---
-<span class="relative inline-block whitespace-nowrap font-display text-lg font-bold tabular-nums">
+<span class="relative inline-block whitespace-nowrap font-display text-lg font-bold tabular-nums cards:mr-3.5">
   {if @data.price, do: "$#{@data.price}", else: "?"}<.note
     :if={@data.price_note}
     id={"note-#{@entry.slug}"}
