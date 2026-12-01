@@ -1,5 +1,30 @@
 import "./theme";
 
+// Notes open on hover where the browser lacks interest invokers (`interestfor`), which
+// open them natively; click and tap already work everywhere through `popovertarget`.
+if (!("interestForElement" in HTMLButtonElement.prototype)) {
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[interestfor]")) {
+    const note = document.getElementById(button.getAttribute("interestfor") ?? "");
+    if (!note) continue;
+
+    let closing = 0;
+    const show = () => {
+      clearTimeout(closing);
+      if (!note.matches(":popover-open")) note.showPopover({ source: button });
+    };
+    const hide = () => {
+      closing = window.setTimeout(() => {
+        if (note.matches(":popover-open")) note.hidePopover();
+      }, 150);
+    };
+
+    for (const target of [button, note]) {
+      target.addEventListener("pointerenter", (event) => event.pointerType === "mouse" && show());
+      target.addEventListener("pointerleave", (event) => event.pointerType === "mouse" && hide());
+    }
+  }
+}
+
 // Copy buttons: data-copy names the element whose text goes to the clipboard, and the
 // button carries data-copied for two seconds so its label can say so.
 for (const button of document.querySelectorAll<HTMLButtonElement>("[data-copy]")) {

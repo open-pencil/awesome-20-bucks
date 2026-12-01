@@ -1,10 +1,14 @@
 ---
-# An asterisk that opens a short note in a popover anchored beneath it.
+# An asterisk that opens a short note in a popover anchored beneath it: on hover or focus
+# through interest invokers (`interestfor`), and on click or tap through `popovertarget`.
+# assets/app.ts adds hover where browsers lack interest invokers.
 assigns = assign_new(assigns, :class, fn -> "text-muted hover:text-ink" end)
 ---
 <button
   type="button"
   popovertarget={@id}
+  popovertargetaction="show"
+  interestfor={@id}
   class={["ml-0.5 cursor-help align-super text-[0.45em] font-medium", @class]}
   aria-label={@text}
 >*</button>
