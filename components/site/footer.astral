@@ -1,0 +1,20 @@
+<footer class="gutter border-t border-rule">
+  <div class="sheet grid gap-6 py-10 text-sm text-muted sm:grid-cols-[minmax(0,1fr)_auto]">
+    <p class="max-w-2xl">
+      Run by the <a class="text-ink underline" href="https://openpencil.dev">OpenPencil</a> team,
+      so we are not neutral. Facts are sourced and dated, mottos are quoted word for word, and
+      logos belong to their owners. Something wrong or missing?
+      <a
+        class="text-ink underline"
+        href="https://github.com/open-pencil/awesome-20-bucks/blob/main/CONTRIBUTING.md"
+      >Open a pull request</a>.
+    </p>
+    <nav class="flex flex-wrap gap-x-5 gap-y-2 [&_a]:inline-flex [&_a]:items-center [&_a]:gap-1.5 [&_a]:no-underline [&_a:hover]:text-ink">
+      <a href="https://github.com/open-pencil/awesome-20-bucks">
+        <.icon name="simple-icons:github" class="size-4" aria-hidden="true" />GitHub
+      </a>
+      <a href="/tools.json"><.icon name="lucide:braces" class="size-4" aria-hidden="true" />tools.json</a>
+      <a href="/llms.txt"><.icon name="lucide:bot" class="size-4" aria-hidden="true" />llms.txt</a>
+    </nav>
+  </div>
+</footer>

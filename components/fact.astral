@@ -1,0 +1,8 @@
+---
+# One line of a tool's fact sheet: the label, then the value.
+assigns = assign_new(assigns, :class, fn -> nil end)
+---
+<div class="grid grid-cols-[10rem_minmax(0,1fr)] gap-4 border-b border-rule py-3.5 max-[520px]:grid-cols-1 max-[520px]:gap-0.5">
+  <dt class="text-muted">{@label}</dt>
+  <dd class={@class}>{render_slot(@inner_block)}</dd>
+</div>

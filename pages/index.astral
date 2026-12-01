@@ -1,0 +1,166 @@
+---
+alias TwentyBucks.{GitHub, Tools}
+alias TwentyBucks.Site, as: SiteInfo
+
+assigns =
+  assign(assigns,
+    title: "#{SiteInfo.name()}: #{SiteInfo.title()}",
+    lead: Tools.ours(@site),
+    rows: Tools.market(@site),
+    stats: Tools.stats(@site),
+    strip: Tools.price_strip(@site),
+    adjacent: Tools.with_status(@site, "adjacent"),
+    dead: Tools.with_status(@site, "dead"),
+    repo: GitHub.stats(),
+    repo_url: GitHub.url()
+  )
+---
+<Layouts.base {assigns}>
+  <div class="bg-note text-white">
+    <Site.header home />
+
+    <section class="gutter pb-10 pt-6 sm:pt-10" aria-labelledby="title">
+      <div class="sheet">
+        <h1 id="title" class="max-w-[13ch] text-[clamp(2.75rem,7.2vw,6rem)] font-bold xl:max-w-none">
+          Where should you invest your $20?
+        </h1>
+        <div class="mt-6 grid gap-6 sm:mt-8 sm:gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+          <div class="text-xl sm:text-2xl">
+            <p>
+              <a href={SiteInfo.figma_pricing()} class="underline decoration-white/30 underline-offset-4 hover:decoration-white">Figma charges $20 a seat.</a>
+              {@stats.competitors} startups want it.
+            </p>
+            <p class="mt-2 text-lime">Design agents deserve a free, open-source harness.</p>
+          </div>
+          <dl class="grid grid-cols-3 gap-x-6 sm:gap-x-12">
+            <.stat value={@stats.about_twenty} label="charge about $20" />
+            <.stat value={@stats.metering} label="meter your agent" class="text-coral" />
+            <.stat value="$0" label="OpenPencil" class="text-lime" />
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <Market.strip columns={@strip} />
+  </div>
+
+  <section :if={@lead} class="gutter py-16" aria-labelledby="pick">
+    <div class="sheet grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+      <div class="flex flex-col justify-between gap-8 rounded-3xl bg-lime p-8 text-note sm:p-10">
+        <div>
+          <p class="font-medium">Our lead investment</p>
+          <div class="mt-4 flex items-center gap-4">
+            <.logo entry={@lead} size={56} />
+            <h2 id="pick" class="text-4xl font-bold">{@lead.data.name}</h2>
+          </div>
+          <p class="mt-5 max-w-md text-lg">
+            Open-source design editor. Opens .fig files, speaks MCP to any agent, runs in the
+            browser and as a desktop app, and works offline. MIT licensed.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
+          <a
+            href={@lead.data.donate}
+            class="inline-flex items-center gap-2 rounded-full bg-note px-6 py-3 font-semibold text-white no-underline hover:bg-note-deep"
+          >
+            <.icon name="lucide:heart" class="size-4" aria-hidden="true" />Invest $20
+          </a>
+          <a href={@repo_url} class="inline-flex items-center gap-4 font-medium no-underline hover:underline">
+            <span class="inline-flex items-center gap-1.5">
+              <.icon name="simple-icons:github" class="size-4" aria-hidden="true" />GitHub
+            </span>
+            <span :if={@repo} class="inline-flex items-center gap-1.5">
+              <.icon name="lucide:star" class="size-4" aria-hidden="true" />{@repo.stars}
+            </span>
+            <span :if={@repo} class="inline-flex items-center gap-1.5">
+              <.icon name="lucide:git-fork" class="size-4" aria-hidden="true" />{@repo.forks}
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <.versus />
+    </div>
+  </section>
+
+  <section id="market" class="gutter pb-16" aria-labelledby="market-title">
+    <div class="sheet">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 id="market-title" class="text-4xl font-bold">The market map</h2>
+        <p class="max-w-md text-sm text-muted">
+          Ranked by <a href={Tools.tranco_url()}>Tranco</a> traffic rank, busiest first. Prices are
+          the cheapest paid plan per editor per month; an asterisk opens the catch.
+        </p>
+      </div>
+
+      <div class="mt-8">
+        <Market.table rows={@rows} />
+      </div>
+    </div>
+  </section>
+
+  <section class="gutter pb-20" aria-label="Adjacent tools and the Graveyard">
+    <div class="sheet grid gap-12 border-t border-rule pt-14 md:grid-cols-2">
+      <div>
+        <h2 class="text-2xl font-bold">Adjacent: prompt to app</h2>
+        <p class="mt-2 text-muted">Not design tools, but they want the same $20.</p>
+        <ul class="mt-6 divide-y divide-rule">
+          <li :for={tool <- @adjacent} class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 py-3">
+            <span>
+              <a class="font-semibold" href={tool.data.url}>{tool.data.name}</a>
+              <span class="text-muted">{tool.data.description}</span>
+            </span>
+            <span class="font-display font-bold tabular-nums">
+              {if tool.data.price, do: "$#{tool.data.price}"}
+            </span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="flex items-center gap-2 text-2xl font-bold">
+          <.icon name="lucide:skull" class="size-6 text-muted" aria-hidden="true" />Graveyard
+        </h2>
+        <p class="mt-2 text-muted">They wanted it too.</p>
+        <ul class="mt-6 divide-y divide-rule">
+          <li :for={tool <- @dead} class="grid grid-cols-[minmax(0,1fr)_auto] gap-4 py-3">
+            <a href={tool.route_path} class="font-semibold text-muted line-through">{tool.data.name}</a>
+            <a href={tool.data.fate_source} class="text-muted">{tool.data.fate}</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="gutter bg-note py-20 text-white" aria-labelledby="join">
+    <div class="sheet grid items-center gap-14 md:grid-cols-2">
+      <div class="mx-auto w-full max-w-md -rotate-1 rounded-xl bg-white p-8 font-mono text-sm text-note shadow-[10px_10px_0_var(--color-note-deep)]">
+        <p class="text-center font-sans text-lg font-bold">Term sheet</p>
+        <dl class="mt-6 grid grid-cols-[minmax(0,1fr)_auto] gap-y-2.5 [&_dd]:text-right">
+          <dt>Investment</dt><dd>$20</dd>
+          <dt>Equity</dt><dd>0%</dd>
+          <dt>Ownership of your files</dt><dd>100%</dd>
+          <dt>Agent calls</dt><dd>Unmetered</dd>
+          <dt>Lead investor</dt><dd>You</dd>
+          <dt>Exit</dt><dd>Not needed</dd>
+        </dl>
+        <a
+          :if={@lead}
+          href={@lead.data.donate}
+          class="mt-8 flex items-center justify-center gap-2 rounded-full bg-note py-3 font-sans font-semibold text-white no-underline hover:bg-note-deep"
+        >
+          <.icon name="lucide:pen-line" class="size-4" aria-hidden="true" />Sign and invest
+        </a>
+      </div>
+
+      <div>
+        <h2 id="join" class="text-4xl font-bold">Or join the market</h2>
+        <p class="mt-3 text-lg text-white/80">
+          There is clearly room for one more. Your agent can do the rest.
+        </p>
+        <div class="mt-8">
+          <.agent_prompt />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layouts.base>

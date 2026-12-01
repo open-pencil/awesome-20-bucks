@@ -1,0 +1,34 @@
+defmodule TwentyBucks.Site do
+  @moduledoc "Shared identity for page metadata and social cards."
+
+  @doc "The site's display name."
+  @spec name() :: String.t()
+  def name, do: "Awesome $20 Bucks"
+
+  @doc "The public domain, used as a short display label."
+  @spec domain() :: String.t()
+  def domain, do: "twentybucks.ventures"
+
+  @doc "The canonical site origin."
+  @spec url() :: String.t()
+  def url, do: "https://" <> domain()
+
+  @doc "Resolve a site path against the canonical origin."
+  @spec absolute_url(String.t()) :: String.t()
+  def absolute_url(path), do: url() |> URI.merge(path) |> URI.to_string()
+
+  @doc "The home page title, also drawn on the default social card."
+  @spec title() :: String.t()
+  def title, do: "Where should you invest your $20?"
+
+  @doc "The default description for the site and its social card."
+  @spec description(non_neg_integer()) :: String.t()
+  def description(count) do
+    "Figma charges $20 a month per editor. #{count} startups are fighting for that $20. " <>
+      "Or you could own your tools."
+  end
+
+  @doc "Where the $20 comes from: Figma's Professional Full seat, billed monthly."
+  @spec figma_pricing() :: String.t()
+  def figma_pricing, do: "https://www.figma.com/pricing/"
+end

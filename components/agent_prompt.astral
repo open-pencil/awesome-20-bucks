@@ -1,0 +1,28 @@
+---
+# The business plan as a Markdown prompt, highlighted by Lumis, with a copy button.
+# Lumis emits `.l-*` token classes; the arbitrary variants below give them the site's palette.
+assigns = assign(assigns, :html, Phoenix.HTML.raw(TwentyBucks.Prompt.html()))
+---
+<div class="overflow-hidden rounded-2xl bg-note-deep ring-1 ring-white/10">
+  <div class="flex items-center justify-between gap-4 border-b border-white/10 py-2.5 pl-5 pr-2.5">
+    <span class="inline-flex items-center gap-2 text-sm text-white/60">
+      <.icon name="lucide:file-text" class="size-4" aria-hidden="true" />prompt.md
+    </span>
+    <button
+      type="button"
+      data-copy="agent-prompt"
+      class="group inline-flex cursor-pointer items-center gap-2 rounded-full bg-lime px-4 py-2 text-sm font-semibold text-note hover:bg-white"
+    >
+      <.icon name="lucide:copy" class="size-4 group-data-copied:hidden" aria-hidden="true" />
+      <.icon name="lucide:check" class="hidden size-4 group-data-copied:inline" aria-hidden="true" />
+      <span class="group-data-copied:hidden">Copy prompt to your agent</span>
+      <span class="hidden group-data-copied:inline">Copied. Good luck.</span>
+    </button>
+  </div>
+  <div
+    id="agent-prompt"
+    class="p-5 font-mono text-[13px] leading-relaxed text-white/85 sm:text-sm [&_.l-line]:block [&_.l-line]:min-h-[1lh] [&_.l-line:has(>.l-markup-list)]:pl-[3ch] [&_.l-line:has(>.l-markup-list)]:-indent-[3ch] [&_.l-markup-heading-1]:font-bold [&_.l-markup-heading-1]:text-white [&_.l-markup-italic]:italic [&_.l-markup-italic]:text-lime [&_.l-markup-link]:text-white/40 [&_.l-markup-link-label]:text-lime [&_.l-markup-link-url]:text-white/50 [&_.l-markup-list]:text-coral [&_.l-markup-quote]:text-white/60 [&_.l-markup-raw]:text-coral [&_.l-markup-strong]:font-bold [&_.l-markup-strong]:text-white [&_.l-punctuation-special]:text-white/40 [&_code]:whitespace-normal [&_pre]:whitespace-normal"
+  >
+    {@html}
+  </div>
+</div>

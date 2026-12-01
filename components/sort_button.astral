@@ -1,0 +1,10 @@
+---
+# A column header that sorts; the arrow follows the header's aria-sort.
+assigns = assign_new(assigns, :wrap, fn -> false end)
+---
+<button
+  type="button"
+  class={["inline-flex cursor-pointer items-center gap-1 hover:text-ink", @wrap && "whitespace-normal leading-tight"]}
+>
+  {@label}<.icon name="lucide:arrow-down" class="hidden size-3.5 shrink-0 group-aria-[sort=descending]:inline" aria-hidden="true" /><.icon name="lucide:arrow-up" class="hidden size-3.5 shrink-0 group-aria-[sort=ascending]:inline" aria-hidden="true" />
+</button>

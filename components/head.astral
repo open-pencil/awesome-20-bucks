@@ -1,0 +1,39 @@
+---
+alias TwentyBucks.SocialImages
+alias TwentyBucks.Site, as: SiteInfo
+
+route = assigns[:route] || "/"
+canonical = SiteInfo.absolute_url(route)
+tool = assigns[:entry] && assigns[:entry].collection == :tools
+image_url = SiteInfo.absolute_url(SocialImages.path(if tool, do: route))
+image_alt = if tool, do: assigns[:title], else: "#{SiteInfo.title()} — #{SiteInfo.domain()}"
+
+assigns =
+  assigns
+  |> assign(:canonical, canonical)
+  |> assign(:image_url, image_url)
+  |> assign(:image_alt, image_alt)
+---
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#f6f3ea" />
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="canonical" href={@canonical} />
+<title>{@title}</title>
+<meta name="description" content={@description} />
+<meta property="og:type" content="website" />
+<meta property="og:url" content={@canonical} />
+<meta property="og:title" content={@title} />
+<meta property="og:description" content={@description} />
+<meta property="og:site_name" content={SiteInfo.domain()} />
+<meta property="og:image" content={@image_url} />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={@image_alt} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={@title} />
+<meta name="twitter:description" content={@description} />
+<meta name="twitter:image" content={@image_url} />
+<meta name="twitter:image:alt" content={@image_alt} />

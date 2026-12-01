@@ -1,0 +1,29 @@
+<header class="gutter">
+  <nav class="sheet flex items-center justify-between gap-6 py-5 text-sm">
+    <a href="/" class="whitespace-nowrap font-display text-base font-bold tracking-tight no-underline">
+      Awesome $20 Bucks
+    </a>
+    <div class="flex items-center gap-5">
+      <a href="/#market" class="hidden opacity-80 no-underline hover:opacity-100 sm:inline">Market map</a>
+      <a
+        href="https://github.com/open-pencil/awesome-20-bucks/blob/main/CONTRIBUTING.md"
+        class="hidden items-center gap-1.5 opacity-80 no-underline hover:opacity-100 sm:inline-flex"
+      >
+        <.icon name="lucide:plus" class="size-4" aria-hidden="true" />Add a tool
+      </a>
+      <a
+        href="https://github.com/open-pencil/awesome-20-bucks"
+        class="opacity-80 hover:opacity-100"
+        aria-label="Source on GitHub"
+      >
+        <.icon name="simple-icons:github" class="size-5" aria-hidden="true" />
+      </a>
+      <a
+        href="https://ko-fi.com/dannote"
+        class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-lime px-3.5 py-1.5 font-semibold text-note no-underline hover:bg-white"
+      >
+        <.icon name="lucide:heart" class="size-4" aria-hidden="true" />Invest $20
+      </a>
+    </div>
+  </nav>
+</header>

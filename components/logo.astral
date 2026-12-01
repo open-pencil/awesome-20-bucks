@@ -1,0 +1,20 @@
+---
+# A tool's logo on a white tile, so dark marks read on any ground. The tile carries a
+# view-transition name, so it travels between the market map and the tool's page.
+assigns =
+  assigns
+  |> assign_new(:size, fn -> 28 end)
+  |> assign_new(:class, fn -> nil end)
+---
+<span
+  class={["grid shrink-0 place-items-center rounded-[25%] bg-white ring-1 ring-black/10", @class]}
+  style={"width:#{@size}px;height:#{@size}px;view-transition-name:logo-#{@entry.slug}"}
+>
+  <.image
+    src={@entry.data.logo}
+    alt=""
+    width={@size * 2}
+    height={@size * 2}
+    class="size-[72%] object-contain"
+  />
+</span>

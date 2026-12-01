@@ -1,0 +1,8 @@
+/_build/
+/deps/
+/dist/
+/node_modules/
+/assets/.astral/
+/.astral/
+/priv/iconify/sets/
+erl_crash.dump

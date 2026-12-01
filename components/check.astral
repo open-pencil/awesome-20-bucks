@@ -1,0 +1,8 @@
+---
+# A yes is good news unless the column says otherwise.
+good = assigns[:value] != (assigns[:bad] || false)
+assigns = assign(assigns, :tone, if(good, do: "text-good", else: "text-bad"))
+---
+<.icon :if={@value == true} name="lucide:check" class={"inline-block size-4 shrink-0 #{@tone}"} role="img" aria-label="Yes" />
+<.icon :if={@value == false} name="lucide:x" class={"inline-block size-4 shrink-0 #{@tone}"} role="img" aria-label="No" />
+<.icon :if={is_nil(@value)} name="lucide:minus" class="inline-block size-4 shrink-0 text-muted/40" role="img" aria-label="Unknown" />

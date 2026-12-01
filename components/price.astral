@@ -1,0 +1,21 @@
+---
+# The price, with its catch behind an asterisk that opens a popover.
+assigns = assign(assigns, :data, assigns.entry.data)
+---
+<span class="whitespace-nowrap font-display text-lg font-bold tabular-nums">
+  {if @data.price, do: "$#{@data.price}", else: "?"}<button
+    :if={@data.price_note}
+    type="button"
+    popovertarget={"note-#{@entry.slug}"}
+    class="ml-0.5 cursor-help align-super text-xs font-medium text-muted hover:text-ink"
+    aria-label={"About this price: #{@data.price_note}"}
+  >*</button>
+</span>
+<span
+  :if={@data.price_note}
+  id={"note-#{@entry.slug}"}
+  popover
+  class="m-0 inset-auto max-w-72 rounded-[10px] border border-rule bg-paper px-3 py-2.5 text-sm text-ink shadow-lg [position-area:bottom] [position-try-fallbacks:flip-block] not-supports-[position-area:bottom]:inset-0 not-supports-[position-area:bottom]:m-auto not-supports-[position-area:bottom]:h-fit"
+>
+  {@data.price_note}.
+</span>

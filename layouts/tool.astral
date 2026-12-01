@@ -1,0 +1,95 @@
+---
+alias TwentyBucks.Tools
+
+data = @entry.data
+
+assigns =
+  assign(assigns,
+    data: data,
+    features: Enum.reject(Tools.features(), &is_nil(Map.get(data, &1.key))),
+    edit_url:
+      "https://github.com/open-pencil/awesome-20-bucks/edit/main/content/tools/#{@entry.slug}.md"
+  )
+---
+<Layouts.base {assigns} title={"#{@data.name} · Awesome $20 Bucks"} description={Tools.summary(@data)}>
+  <div class="bg-note text-white">
+    <Site.header />
+
+    <section class="gutter pb-14 pt-6 sm:pt-10">
+      <div class="sheet">
+        <a href="/#market" class="inline-flex items-center gap-1.5 text-sm text-white/70 no-underline hover:text-white">
+          <.icon name="lucide:arrow-left" class="size-4" aria-hidden="true" />The market map
+        </a>
+
+        <div class="mt-8 grid gap-8 md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
+          <div>
+            <div class="flex items-center gap-5">
+              <.logo :if={@data.logo} entry={@entry} size={64} />
+              <h1 class={["text-[clamp(2.5rem,6vw,4.5rem)] font-bold", @data.status == "dead" && "line-through decoration-coral"]}>
+                {@data.name}
+              </h1>
+            </div>
+            <blockquote :if={@data.motto && @data.status != "dead"} class="mt-6 max-w-2xl text-xl text-lime sm:text-2xl">
+              <a href={@data.motto_source} class="no-underline hover:underline">“{@data.motto}”</a>
+            </blockquote>
+            <p :if={@data.description} class="mt-6 max-w-2xl text-xl text-lime">{@data.description}</p>
+            <p :if={@data.fate} class="mt-6 text-xl text-lime">
+              <a href={@data.fate_source}>{@data.fate}</a>
+            </p>
+          </div>
+
+          <div :if={@data.price} class="md:text-right">
+            <p class="font-display text-7xl font-bold tabular-nums">${@data.price}</p>
+            <p>
+              <a :if={@data.price_source} href={@data.price_source} class="text-white/70">per editor per month</a>
+              <span :if={!@data.price_source} class="text-white/70">per editor per month</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main class="gutter py-14">
+    <div class="sheet grid gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+      <dl class="border-t border-ink">
+        <.fact :if={@data.price_note} label="The catch">{@data.price_note}.</.fact>
+        <.fact :if={@data.free_tier} label="Free plan">{@data.free_tier}</.fact>
+        <.fact :if={@data.ai} label="AI">{Tools.ai_label(@data.ai)}</.fact>
+        <.fact :for={feature <- @features} label={feature.label} class="flex items-center gap-2">
+          <.check value={Map.get(@data, feature.key)} bad={feature.bad} />
+          <span>
+            {if Map.get(@data, feature.key), do: "Yes", else: "No"}<span :if={feature.key == :meters_agent && @data.meters_agent_note}>: {@data.meters_agent_note}</span>
+            <a
+              :if={feature.source && Map.get(@data, feature.source)}
+              href={Map.get(@data, feature.source)}
+              class="ml-1 inline-flex items-center gap-0.5 text-sm text-muted no-underline hover:text-ink"
+            >source<.icon name="lucide:arrow-up-right" class="size-3.5" aria-hidden="true" /></a>
+          </span>
+        </.fact>
+        <.fact :if={@data.raised} label="Raised">
+          <a :if={@data.raised_source} href={@data.raised_source}>{@data.raised}</a>
+          <span :if={!@data.raised_source}>{@data.raised}</span>
+        </.fact>
+        <.fact :if={@data.launched} label="Launched" class="tabular-nums">{@data.launched}</.fact>
+      </dl>
+
+      <aside class="grid content-start gap-8">
+        <div class="text-lg leading-relaxed [&_a]:underline [&_p+p]:mt-4">
+          {render_slot(@inner_block)}
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href={@data.url} class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-semibold text-paper no-underline">
+            Visit {@data.name}<.icon name="lucide:arrow-up-right" class="size-4" aria-hidden="true" />
+          </a>
+          <a href={@edit_url} class="inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-semibold no-underline ring-1 ring-rule hover:ring-ink">
+            <.icon name="lucide:pencil" class="size-4" aria-hidden="true" />Correct this entry
+          </a>
+        </div>
+        <p class="text-sm text-muted">
+          Checked <time datetime={Date.to_iso8601(@data.checked)}>{Calendar.strftime(@data.checked, "%-d %B %Y")}</time>.
+        </p>
+      </aside>
+    </div>
+  </main>
+</Layouts.base>

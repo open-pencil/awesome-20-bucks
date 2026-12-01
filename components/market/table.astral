@@ -1,0 +1,89 @@
+---
+# The market map: a sortable table that becomes one card per tool in a narrow container.
+# `cards:` and `wide:` are container variants defined in assets/app.css.
+alias TwentyBucks.Tools
+
+assigns = assign(assigns, :features, Tools.features())
+---
+<div class="@container/market">
+  <table data-market class="w-full border-collapse">
+    <thead class="cards:hidden">
+      <tr class="*:sticky *:top-0 *:z-10 *:border-b *:border-ink *:bg-paper *:px-2 *:py-3 *:align-bottom *:text-[13px] *:font-medium *:whitespace-nowrap *:text-muted">
+        <th scope="col" data-sort="name" data-order="ascending" class="group text-left">
+          <.sort_button label="Tool" />
+        </th>
+        <th scope="col" class="text-left">Their words</th>
+        <th
+          scope="col"
+          data-sort="rank"
+          data-order="ascending"
+          aria-sort="ascending"
+          title="Tranco traffic rank of the tool's website; lower is busier"
+          class="group text-right"
+        >
+          <.sort_button label="Traffic rank" />
+        </th>
+        <th scope="col" data-sort="price" class="group text-center">
+          <.sort_button label="$/mo" />
+        </th>
+        <th
+          :for={feature <- @features}
+          scope="col"
+          data-sort={feature.key}
+          title={feature.hint}
+          class="group text-center"
+        >
+          <.sort_button label={feature.label} wrap />
+        </th>
+        <th scope="col" class="text-left">Raised</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr
+        :for={tool <- @rows}
+        data-ours={tool.data.ours}
+        {Tools.sort_keys(tool)}
+        class="*:border-b *:border-rule *:px-2 *:py-3.5 *:align-middle data-ours:bg-highlight cards:grid cards:grid-cols-[minmax(0,1fr)_auto] cards:gap-x-4 cards:gap-y-1.5 cards:border-b cards:border-rule cards:py-4 cards:*:border-0 cards:*:p-0 cards:data-ours:-mx-3 cards:data-ours:rounded-xl cards:data-ours:px-3"
+      >
+        <td>
+          <a
+            href={tool.route_path}
+            class="flex items-center gap-3 whitespace-nowrap font-semibold no-underline hover:underline"
+          >
+            <.logo entry={tool} size={28} />
+            {tool.data.name}
+          </a>
+        </td>
+        <td class="max-w-64 text-[15px] text-muted cards:col-span-full">
+          <a href={tool.data.motto_source} class="no-underline hover:underline">“{tool.data.motto}”</a>
+        </td>
+        <td class="text-right text-sm tabular-nums text-muted cards:col-span-full cards:text-left">
+          <span :if={tool.data.tranco} class="wide:hidden">Traffic rank </span>{Tools.rank_label(tool.data.tranco)}
+          <span :if={!tool.data.tranco && !tool.data.ours} class="text-muted/60">Not ranked</span>
+        </td>
+        <td class="text-center cards:col-start-2 cards:row-start-1">
+          <.price entry={tool} />
+        </td>
+        <td :for={feature <- @features} title={feature.hint} class="text-center cards:hidden">
+          <.check value={Map.get(tool.data, feature.key)} bad={feature.bad} />
+        </td>
+        <td class="wide:hidden cards:col-span-full">
+          <ul class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted">
+            <li
+              :for={feature <- @features}
+              :if={not is_nil(Map.get(tool.data, feature.key))}
+              class="flex items-center gap-1"
+            >
+              <.check value={Map.get(tool.data, feature.key)} bad={feature.bad} />{feature.label}
+            </li>
+          </ul>
+        </td>
+        <td class="text-sm tabular-nums text-muted">
+          <span :if={tool.data.raised} class="wide:hidden">Raised </span>
+          <a :if={tool.data.raised_source} href={tool.data.raised_source}>{tool.data.raised}</a>
+          <span :if={!tool.data.raised_source}>{tool.data.raised}</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
