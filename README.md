@@ -42,6 +42,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Brilliant](https://brilliant.design) - $20 a month. Personal plan; Team is from $25 a seat. “The intelligent canvas for the agent era.”
 - [Wonder](https://wonder.design) - $20 a month. “Where you and your agents design and code on the same canvas.”
 - [Kite](https://kite.new/) - $20 a month. “The design canvas for agents and humans.” [Meters the agent you already pay for.](https://kite.new/pricing)
+- [Claude Design](https://claude.com/design) - $20 a month. Claude Pro; Claude Design is included with every plan, Free too. “Design your idea with Claude”
 - [Moonchild](https://moonchild.ai) - $15 a month. “Stop designing from scratch”
 - [Tenor](https://tenor.design) - $25 a month. $22 billed yearly; no free plan. “A clear way forward”
 

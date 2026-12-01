@@ -7,16 +7,18 @@ defmodule Mix.Tasks.Tranco do
       mix tranco
 
   Tranco ranks websites by traffic and publishes the ranking daily. The rank is read for
-  the registrable domain of the tool's `url`; a tool on someone else's subdomain, such as
-  Google Stitch on `withgoogle.com`, is skipped, and a domain outside the ranking loses its
-  rank. The API allows one query a second, so the task waits between requests.
+  the registrable domain of the tool's `url`; a tool on a domain shared with a bigger
+  product, such as Google Stitch on `withgoogle.com` or Claude Design on `claude.com`, is
+  skipped, and a domain outside the ranking loses its rank. The API allows one query a second, so the task waits between requests.
   """
 
   use Mix.Task
 
   @api "https://tranco-list.eu/api/ranks/domain/"
   @pause :timer.seconds(1) + 100
-  @shared ~w(withgoogle.com)
+  # Domains that rank a whole company rather than the tool: Google Stitch lives on
+  # withgoogle.com, and claude.com is all of Claude, not just Claude Design.
+  @shared ~w(withgoogle.com claude.com)
 
   @impl Mix.Task
   def run(_args) do
