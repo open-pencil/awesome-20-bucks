@@ -36,6 +36,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Pixso](https://pixso.net) - $18 a month. Monthly billing is “to be discontinued”; $148 a seat yearly. “The collaborative UI/UX design tool, powered by AI” [Meters the agent you already pay for.](https://pixso.net/pixso-mcp/)
 - [pen.dev](https://www.pen.dev/) - $20 a month. “pen.dev is an agentic canvas for building bold ideas.” [Meters the agent you already pay for.](https://www.pen.dev/pricing)
 - [Subframe](https://www.subframe.com/) - $20 a month. “Design & build in one tool.”
+- [Shaders](https://shaders.com) - $15 a month. $10 a month billed yearly. “The canvas where agents ship magic.” [Meters the agent you already pay for.](https://shaders.com/llms.txt)
 - [Banani](https://www.banani.co) - $20 a month. “Design stunning UIs with AI”
 - [Flowstep](https://flowstep.ai) - $15 a month. 80 AI messages a month. “The design canvas for agents.”
 - [Polymet](https://polymet.ai) - $25 a month. Per organization, not per seat. “AI product designer, at your service.”
@@ -73,6 +74,7 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 
 *Ask sales. We assume about $20.*
 
+- [Mainframe](https://mainframe.app) - “Design in your codebase with your agents and team.”
 - [Lunagraph](https://www.lunagraph.com) - “Design with code. Code with design.”
 - [Noon](https://noon.design) - “Let design build”
 - [Proto](https://prototypes.fun) - “The Designer's Coding Agent”
