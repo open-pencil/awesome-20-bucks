@@ -3,6 +3,8 @@
 # through interest invokers (`interestfor`), and on click or tap through `popovertarget`.
 # assets/app.ts adds hover where browsers lack interest invokers. The asterisk hangs past
 # the end of its number (the parent must be `relative`), so numbers align with or without one.
+# The note opens below and to the left of its asterisk, since asterisks sit at the right of
+# prices, and tries the other sides when that would leave the screen.
 assigns = assign_new(assigns, :class, fn -> "text-muted hover:text-ink" end)
 ---
 <button
@@ -19,7 +21,7 @@ assigns = assign_new(assigns, :class, fn -> "text-muted hover:text-ink" end)
 <span
   id={@id}
   popover
-  class="m-0 inset-auto max-w-72 rounded-[10px] border border-rule bg-paper px-3 py-2.5 font-sans text-sm font-normal leading-normal tracking-normal text-ink shadow-lg [position-area:bottom] [position-try-fallbacks:flip-block] not-supports-[position-area:bottom]:inset-0 not-supports-[position-area:bottom]:m-auto not-supports-[position-area:bottom]:h-fit"
+  class="m-0 mt-1 inset-auto w-max max-w-[min(18rem,calc(100vw-2rem))] whitespace-normal rounded-[10px] border border-rule bg-paper px-3 py-2.5 text-left font-sans text-sm font-normal leading-normal tracking-normal text-ink shadow-lg [position-area:bottom_span-left] [position-try-fallbacks:bottom_span-right,top_span-left,top_span-right] not-supports-[position-area:bottom]:inset-0 not-supports-[position-area:bottom]:m-auto not-supports-[position-area:bottom]:h-fit"
 >
   {@text}
 </span>
