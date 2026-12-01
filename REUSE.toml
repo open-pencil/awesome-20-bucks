@@ -1,0 +1,45 @@
+# Which license covers which files, in the REUSE format (https://reuse.software). Later
+# annotations override earlier ones for the paths they match.
+version = 1
+
+# The site: Elixir modules, templates, styles, scripts and tooling.
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Danila Poyarkov and OpenPencil contributors"
+SPDX-License-Identifier = "MIT"
+
+# The list itself: tool entries, the README and its generated list, free for anyone to reuse.
+[[annotations]]
+path = ["content/tools/*.md", "README.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Danila Poyarkov and OpenPencil contributors"
+SPDX-License-Identifier = "CC0-1.0"
+
+# The README banner: our card, drawn with other companies' logos.
+[[annotations]]
+path = "media/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Danila Poyarkov and OpenPencil contributors"
+SPDX-License-Identifier = "CC0-1.0 AND LicenseRef-Third-Party-Logos"
+
+# Other companies' logos, shown to identify their products.
+[[annotations]]
+path = "content/tools/logos/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Their respective owners"
+SPDX-License-Identifier = "LicenseRef-Third-Party-Logos"
+
+# Inter and Inter Tight, for the site and the social cards.
+[[annotations]]
+path = ["public/fonts/**", "priv/fonts/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2016 The Inter Project Authors"
+SPDX-License-Identifier = "OFL-1.1"
+
+# Icons bundled by PhoenixIconify: Lucide (ISC) and Simple Icons (CC0).
+[[annotations]]
+path = "priv/iconify/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Lucide Contributors; Simple Icons Collaborators"
+SPDX-License-Identifier = "ISC AND CC0-1.0"

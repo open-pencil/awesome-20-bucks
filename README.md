@@ -144,5 +144,5 @@ There is clearly room for one more. Copy this prompt to your agent:
 
 - Tools are ranked by their website's [Tranco](https://tranco-list.eu) traffic rank, refreshed weekly by `mix tranco`. Prices are the cheapest paid plan per editor per month, billed monthly, unless noted. Every price, feature and funding figure is linked to its source on [twentybucks.ventures](https://twentybucks.ventures), the raw data is in [tools.json](https://twentybucks.ventures/tools.json), and agents can start from [llms.txt](https://twentybucks.ventures/llms.txt).
 - The list between the markers in this file is generated from [`content/tools`](content/tools) by `mix astral.build`. Edit the entries, not this README.
-- Mottos and logos belong to their owners and are shown to identify each product.
+- The list and its data are [CC0 1.0](LICENSES/CC0-1.0.txt): public domain, reuse them freely. The site's code is [MIT](LICENSE). Mottos and logos belong to their owners and are shown to identify each product. [REUSE.toml](REUSE.toml) maps every file to its license.
 - To develop the site, install Elixir 1.18 or later and run `mix deps.get` and `mix astral.dev`. It is built with [Astral](https://github.com/elixir-volt/astral) and Tailwind.

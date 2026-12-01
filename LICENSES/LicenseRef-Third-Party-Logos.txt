@@ -1,0 +1,9 @@
+Third-party logos
+
+The logos in content/tools/logos/, and those drawn into media/banner.png and the
+generated social images, belong to the companies they represent. They are trademarks
+of their owners, shown only to identify each product in a factual comparison, and are
+not licensed by this repository under any terms. Using them elsewhere is subject to
+their owners' rights and policies.
+
+To have a logo corrected or removed, open an issue or a pull request.

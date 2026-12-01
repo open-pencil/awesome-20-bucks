@@ -56,3 +56,7 @@ Leave `tranco` out: `mix tranco` fills in the traffic rank, and a weekly workflo
 - Mottos are quoted exactly. No paraphrasing, no editorialising.
 - Visual design or canvas tools only. Prompt-to-app builders are a different market.
 - Corrections from vendors are welcome. Include a link to the page that shows the change.
+
+## License
+
+By contributing, you agree that tool entries and README changes are released under [CC0 1.0](LICENSES/CC0-1.0.txt) and code changes under the [MIT License](LICENSE). Add a logo only if it is the company's own, taken from its site; logos stay their owners' property.
