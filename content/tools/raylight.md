@@ -20,4 +20,4 @@ desktop: false
 open_source: false
 tranco: 645397
 ---
-Screens in real HTML and CSS, animated in 3D into launch videos. Your own agent works over MCP with [no cap on calls on every plan](https://www.raylight.app/pricing); credits pay only for generated sound, the built-in agent and API videos. A [Figma plugin](https://www.raylight.app/figma) sends frames over as editable layers.
+Screens in real HTML and CSS, animated in 3D into launch videos. Your own agent works over MCP with [no cap on calls on every plan](https://www.raylight.app/pricing), and credits pay for extras such as generated sound, the built-in agent and API videos. A [Figma plugin](https://www.raylight.app/figma) sends frames over as editable layers.
