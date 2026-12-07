@@ -21,6 +21,6 @@ figma_import_source: "https://docs.pen.dev/core-concepts/import-and-export"
 desktop: true
 open_source: false
 launched: 2025
-tranco: 676527
+tranco: 648060
 ---
 Formerly Pencil. pen.dev and Paper each publish a comparison page about the other.

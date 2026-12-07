@@ -22,6 +22,6 @@ figma_import_source: "https://paper.design/docs/paste/figma"
 desktop: true
 open_source: false
 launched: 2025
-tranco: 54434
+tranco: 47944
 ---
 Calls Figma-style tools “legacy tools that draw abstract representations of interfaces”.

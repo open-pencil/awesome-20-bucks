@@ -9,6 +9,6 @@ raised_source: "https://alleywatch.com/2024/12/mainframe-proactive-ai-assistant-
 logo: "./logos/mainframe.png"
 ai: "byo-agent"
 open_source: false
-tranco: 3561200
+tranco: 3480544
 ---
 Jordan Singer's company, after [winding down Cobot](https://blog.mainfra.me/p/sunset) in November 2025. For now the site is a waitlist.

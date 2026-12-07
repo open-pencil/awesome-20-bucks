@@ -16,6 +16,6 @@ mcp: true
 mcp_source: "https://flora.ai/llms.txt"
 open_source: false
 launched: 2025
-tranco: 114471
+tranco: 117474
 ---
 A generative image and video canvas. Its MCP [quotes the cost in US dollars](https://docs.flora.ai/mcp.md) before every run.

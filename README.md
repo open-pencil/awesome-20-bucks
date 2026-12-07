@@ -53,10 +53,10 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 *More than $25, because agents are expensive.*
 
 - [UXPin](https://www.uxpin.com) - $49 a month. “Design, generate, and ship. With real coded components.”
-- [Moda](https://moda.app) - $30 a month. Credits: 6,000 a seat a month. “Finally, AI designs you can edit”
 - [UX Pilot](https://uxpilot.ai) - $29 a month. “Create UI that’s worth building on”
-- [Tempo](https://www.tempo.new) - $50 a month. One user; each extra is $40, and tests are metered. “design with code”
+- [Moda](https://moda.app) - $30 a month. Credits: 6,000 a seat a month. “Finally, AI designs you can edit”
 - [Figr](https://figr.design) - $39 a month. “Design with an AI that already understands your product”
+- [Tempo](https://www.tempo.new) - $50 a month. One user; each extra is $40, and tests are metered. “design with code”
 - [Sleek](https://sleek.design) - $29 a month. “Make your app look designed.”
 - [Dessn](https://www.dessn.com) - $30 a month. “Your entire product, on a canvas.” [Meters the agent you already pay for.](https://www.dessn.com/pricing)
 

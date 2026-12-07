@@ -18,6 +18,6 @@ meters_agent_source: "https://shaders.com/llms.txt"
 desktop: true
 open_source: false
 launched: 2025
-tranco: 1101177
+tranco: 1078099
 ---
 A desktop canvas where your own agent designs WebGPU shader effects. The free plan allows [200 agent edits a week](https://shaders.com/llms.txt), where an edit is any change your agent makes on the canvas; Pro makes them unlimited.

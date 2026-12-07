@@ -14,5 +14,5 @@ mcp_source: "https://docs.figr.design/docs/design-intelligence/figr-mcp"
 figma_import: true
 figma_import_source: "https://figr.design/feature/figma-sync"
 open_source: false
-tranco: 1134873
+tranco: 1077527
 ---

@@ -20,6 +20,6 @@ open_format: true
 desktop: true
 open_source: false
 launched: 2026
-tranco: 3368373
+tranco: 2892265
 ---
 Its paid plan is exactly [$20 a month](https://brilliant.design/pricing), and it keeps a [Figma alternative](https://brilliant.design/figma-alternative.mdx) page. Your own agents get unlimited canvas work over MCP on every plan.

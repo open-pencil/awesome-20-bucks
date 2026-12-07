@@ -16,6 +16,6 @@ open_format: true
 desktop: true
 open_source: true
 launched: 2026
-tranco: 45602
+tranco: 44758
 ---
 Open source under Apache 2.0, with [110,553 GitHub stars](https://github.com/nexu-io/open-design) on December 1, 2026. Its page title: “Best Open Source Claude Design Alternative”.

@@ -16,6 +16,6 @@ figma_import_source: "https://www.tempo.new/ ('Import from Figma, Chrome or GitH
 open_format: true
 desktop: true
 open_source: false
-tranco: 1060407
+tranco: 1081306
 ---
 The cheapest paid seat is [$50 a month](https://www.tempo.new/pricing), two and a half Figma seats. It also sells “Agent+”, a service that [began in a 1:1 with Paul Graham](https://www.tempo.new/ai-agent-plus).

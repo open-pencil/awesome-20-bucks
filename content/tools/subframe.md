@@ -16,6 +16,6 @@ figma_import_source: "https://docs.subframe.com/design/ask-ai/image-to-design"
 desktop: true
 open_source: false
 launched: 2024
-tranco: 855173
+tranco: 732629
 ---
 Its /figma page is titled “The Best Figma Alternative for Code”.

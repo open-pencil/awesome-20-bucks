@@ -18,5 +18,5 @@ figma_import: true
 figma_import_source: "https://www.magicpatterns.com/docs/documentation/importing/figma"
 open_source: false
 launched: 2023
-tranco: 269721
+tranco: 268297
 ---

@@ -16,5 +16,5 @@ figma_import_source: "https://www.mockplus.com/mockplus-dt"
 offline: true
 desktop: true
 open_source: false
-tranco: 192326
+tranco: 192484
 ---

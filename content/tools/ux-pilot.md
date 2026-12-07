@@ -17,6 +17,6 @@ offline: false
 desktop: false
 open_source: false
 launched: 2023
-tranco: 279326
+tranco: 269587
 ---
 Its own pricing page gives three different starting prices: $14, $22 and $29.

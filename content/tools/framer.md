@@ -19,6 +19,6 @@ figma_import_source: "https://www.framer.com/academy/lessons/framer-fundamentals
 desktop: true
 open_source: false
 launched: 2014
-tranco: 4979
+tranco: 4924
 ---
 One of Framer's own pages is titled “Framer: AI Figma alternative”.

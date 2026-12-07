@@ -21,6 +21,6 @@ figma_import: true
 figma_import_source: "https://pixso.net"
 desktop: true
 open_source: false
-tranco: 383225
+tranco: 375351
 ---
 Publishes [“The Best Figma Alternative (Free)”](https://pixso.net/reviews/figma-alternative/). [TechNode](https://technode.com/2022/03/30/chinese-figma-like-platform-pixso-receives-100-million-in-series-pre-a/) called it the “Chinese Figma-like platform”.

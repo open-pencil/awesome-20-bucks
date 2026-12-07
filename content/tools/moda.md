@@ -18,6 +18,6 @@ meters_agent: false
 meters_agent_source: "https://docs.moda.app/llms-full.txt"
 open_source: false
 launched: 2026
-tranco: 273365
+tranco: 273961
 ---
 On the free plan, [only the first three seats add credits](https://docs.moda.app/llms-full.txt): “Inviting your fourth teammate gives them access — it does not increase your balance.”
