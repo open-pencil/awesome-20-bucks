@@ -12,5 +12,5 @@ ai: "both"
 mcp: true
 mcp_source: "https://sleek.design/agents"
 open_source: false
-tranco: 1259077
+tranco: 1347172
 ---

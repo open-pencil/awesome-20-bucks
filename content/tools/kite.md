@@ -21,6 +21,6 @@ offline: false
 desktop: true
 open_source: false
 launched: 2026
-tranco: 4060022
+tranco: 4034725
 ---
 Pro is $20 per editor per month, or $16 billed yearly.

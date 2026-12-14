@@ -19,6 +19,6 @@ open_format: true
 desktop: true
 open_source: true
 launched: 2026
-tranco: 1500011
+tranco: 1232360
 ---
 Its GitHub description: “The open-source alternative to Paper.design”. Free to self-host under AGPL-3.0.

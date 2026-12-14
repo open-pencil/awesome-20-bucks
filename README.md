@@ -34,8 +34,8 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Relume](https://www.relume.ai) - $18 a month. “From $18”, per account. “Fastest AI website builder for simple marketing sites”
 - [Magic Patterns](https://www.magicpatterns.com/) - $20 a month. Per workspace, not per seat. “The design layer of your software factory.”
 - [Pixso](https://pixso.net) - $18 a month. Monthly billing is “to be discontinued”; $148 a seat yearly. “The collaborative UI/UX design tool, powered by AI” [Meters the agent you already pay for.](https://pixso.net/pixso-mcp/)
-- [Raylight](https://www.raylight.app) - $15 a month. $12 a month billed yearly. “Design your product. Make its launch video.”
 - [pen.dev](https://www.pen.dev/) - $20 a month. “pen.dev is an agentic canvas for building bold ideas.” [Meters the agent you already pay for.](https://www.pen.dev/pricing)
+- [Raylight](https://www.raylight.app) - $15 a month. $12 a month billed yearly. “Design your product. Make its launch video.”
 - [Subframe](https://www.subframe.com/) - $20 a month. “Design & build in one tool.”
 - [Shaders](https://shaders.com) - $15 a month. $10 a month billed yearly. “The canvas where agents ship magic.” [Meters the agent you already pay for.](https://shaders.com/llms.txt)
 - [Banani](https://www.banani.co) - $20 a month. “Design stunning UIs with AI”
@@ -56,8 +56,8 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [UXPin](https://www.uxpin.com) - $49 a month. “Design, generate, and ship. With real coded components.”
 - [UX Pilot](https://uxpilot.ai) - $29 a month. “Create UI that’s worth building on”
 - [Moda](https://moda.app) - $30 a month. Credits: 6,000 a seat a month. “Finally, AI designs you can edit”
-- [Figr](https://figr.design) - $39 a month. “Design with an AI that already understands your product”
 - [Tempo](https://www.tempo.new) - $50 a month. One user; each extra is $40, and tests are metered. “design with code”
+- [Figr](https://figr.design) - $39 a month. “Design with an AI that already understands your product”
 - [Sleek](https://sleek.design) - $29 a month. “Make your app look designed.”
 - [Dessn](https://www.dessn.com) - $30 a month. “Your entire product, on a canvas.” [Meters the agent you already pay for.](https://www.dessn.com/pricing)
 

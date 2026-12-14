@@ -17,6 +17,6 @@ figma_import: true
 figma_import_source: "https://www.magicpath.ai/pricing"
 offline: false
 open_source: false
-tranco: 361440
+tranco: 397407
 ---
 Its pricing page opens on annual billing. Its homepage says it “lives in the cloud”.

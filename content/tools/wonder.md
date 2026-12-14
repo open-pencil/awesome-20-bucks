@@ -18,5 +18,5 @@ offline: false
 desktop: true
 open_source: false
 launched: 2026
-tranco: 3699683
+tranco: 3583298
 ---
