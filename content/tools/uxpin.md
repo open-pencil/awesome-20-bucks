@@ -19,6 +19,6 @@ offline: false
 desktop: true
 open_source: false
 launched: 2010
-tranco: 70101
+tranco: 71110
 ---
 At $49, more than twice a Figma Full seat.

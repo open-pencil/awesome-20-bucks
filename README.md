@@ -42,8 +42,8 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Flowstep](https://flowstep.ai) - $15 a month. 80 AI messages a month. “The design canvas for agents.”
 - [Polymet](https://polymet.ai) - $25 a month. Per organization, not per seat. “AI product designer, at your service.”
 - [Brilliant](https://brilliant.design) - $20 a month. Personal plan; Team is from $25 a seat. “The intelligent canvas for the agent era.”
-- [Wonder](https://wonder.design) - $20 a month. “Where you and your agents design and code on the same canvas.”
 - [Kite](https://kite.new/) - $20 a month. “The design canvas for agents and humans.” [Meters the agent you already pay for.](https://kite.new/pricing)
+- [Wonder](https://wonder.design) - $20 a month. “Where you and your agents design and code on the same canvas.”
 - [Claude Design](https://claude.com/design) - $20 a month. Claude Pro; Claude Design is included with every plan, Free too. “Design your idea with Claude”
 - [Modeinspect](https://modeinspect.com) - $20 a month. Flat per person, with monthly agent limits. “Design what ships. Not a picture of it.”
 - [Moonchild](https://moonchild.ai) - $15 a month. “Stop designing from scratch”

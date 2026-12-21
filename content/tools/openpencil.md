@@ -24,7 +24,7 @@ raised: $0
 launched: 2026
 ours: true
 donate: https://ko-fi.com/dannote
-tranco: 2846284
+tranco: 2206287
 ---
 
 Opens `.fig` and `.pen` files, built-in AI with your own provider, an MCP server and a CLI for agents,
