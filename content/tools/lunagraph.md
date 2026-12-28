@@ -11,6 +11,5 @@ mcp: true
 mcp_source: "https://www.lunagraph.com/docs/guides/connect-an-agent"
 desktop: true
 open_source: false
-tranco: 4479792
 ---
 Its chat runs Claude Code, which [needs a Claude Pro or Max subscription](https://www.lunagraph.com/docs), so you pay Anthropic before you pay Lunagraph.

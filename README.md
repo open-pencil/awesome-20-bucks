@@ -35,14 +35,14 @@ We build [OpenPencil](https://github.com/open-pencil/open-pencil), a free and op
 - [Magic Patterns](https://www.magicpatterns.com/) - $20 a month. Per workspace, not per seat. “The design layer of your software factory.”
 - [Pixso](https://pixso.net) - $18 a month. Monthly billing is “to be discontinued”; $148 a seat yearly. “The collaborative UI/UX design tool, powered by AI” [Meters the agent you already pay for.](https://pixso.net/pixso-mcp/)
 - [pen.dev](https://www.pen.dev/) - $20 a month. “pen.dev is an agentic canvas for building bold ideas.” [Meters the agent you already pay for.](https://www.pen.dev/pricing)
-- [Raylight](https://www.raylight.app) - $15 a month. $12 a month billed yearly. “Design your product. Make its launch video.”
 - [Subframe](https://www.subframe.com/) - $20 a month. “Design & build in one tool.”
+- [Raylight](https://www.raylight.app) - $15 a month. $12 a month billed yearly. “Design your product. Make its launch video.”
 - [Shaders](https://shaders.com) - $15 a month. $10 a month billed yearly. “The canvas where agents ship magic.” [Meters the agent you already pay for.](https://shaders.com/llms.txt)
 - [Banani](https://www.banani.co) - $20 a month. “Design stunning UIs with AI”
 - [Flowstep](https://flowstep.ai) - $15 a month. 80 AI messages a month. “The design canvas for agents.”
 - [Polymet](https://polymet.ai) - $25 a month. Per organization, not per seat. “AI product designer, at your service.”
-- [Brilliant](https://brilliant.design) - $20 a month. Personal plan; Team is from $25 a seat. “The intelligent canvas for the agent era.”
 - [Kite](https://kite.new/) - $20 a month. “The design canvas for agents and humans.” [Meters the agent you already pay for.](https://kite.new/pricing)
+- [Brilliant](https://brilliant.design) - $20 a month. Personal plan; Team is from $25 a seat. “The intelligent canvas for the agent era.”
 - [Wonder](https://wonder.design) - $20 a month. “Where you and your agents design and code on the same canvas.”
 - [Claude Design](https://claude.com/design) - $20 a month. Claude Pro; Claude Design is included with every plan, Free too. “Design your idea with Claude”
 - [Modeinspect](https://modeinspect.com) - $20 a month. Flat per person, with monthly agent limits. “Design what ships. Not a picture of it.”

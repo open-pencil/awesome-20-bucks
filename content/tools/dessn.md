@@ -17,5 +17,6 @@ meters_agent: true
 meters_agent_note: "50 MCP calls a month on Free"
 meters_agent_source: "https://www.dessn.com/pricing"
 open_source: false
+tranco: 4166713
 ---
 Meters your own agent: [50 MCP calls a month](https://www.dessn.com/pricing) from Claude Code, Codex or Cursor on Free, unlimited at $30 per editor.

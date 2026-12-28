@@ -15,6 +15,6 @@ figma_import: false
 open_format: true
 desktop: true
 open_source: true
-tranco: 981151
+tranco: 940788
 ---
 Lists “Figma alternative” in its meta keywords. Its pricing page offers Windows and Linux downloads that its docs mark as planned.
